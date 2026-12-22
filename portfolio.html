@@ -253,6 +253,36 @@ footer b{font-family:var(--f-head);color:var(--ink)}
 .lang a:hover{color:var(--ink)}
 .lang a.on:hover{color:#fff}
 @media(max-width:560px){.lang a{padding:5px 9px;font-size:12px}.hdr-r{gap:7px}}
+
+/* --- editorial pass --- */
+.oneline{border-block:1px solid var(--line)}
+.oneline .wrap{padding:13px 24px}
+.oneline p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+h1{font-size:clamp(25px,3.2vw,38px);line-height:1.5;margin:0 0 18px}
+h1 .nm{display:block;font-family:var(--f-body);font-weight:700;font-size:15px;letter-spacing:.02em;color:var(--muted);margin-bottom:10px}
+h1 .ln{display:block}
+.lead{max-width:29em}
+.talk{max-width:60ch;margin-top:6px}
+.talk p{margin:0;padding:15px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.75;color:var(--ink)}
+.talk p:last-child{border-bottom:1px solid var(--line)}
+.about .quote{font-size:23px;line-height:1.6;border-inline-start:4px solid var(--gold);padding-inline-start:22px;margin:34px 0 0;max-width:34ch}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+@media(max-width:860px){
+  h1{font-size:clamp(24px,6.6vw,30px);line-height:1.55}
+  .talk p{font-size:16.5px;padding:13px 0}
+  .about .quote{font-size:19px}
+  .oneline .wrap{padding:12px 18px}
+}
+
+#what .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px 60px;align-items:start}
+#what h2{grid-column:1;grid-row:1}
+#what .sub{grid-column:1;grid-row:2;margin:0;max-width:30ch}
+#what .talk{grid-column:2;grid-row:1 / span 2;margin-top:0}
+@media(max-width:860px){
+  #what .wrap{grid-template-columns:1fr;gap:8px}
+  #what h2,#what .sub,#what .talk{grid-column:1;grid-row:auto}
+  #what .talk{margin-top:12px}
+}
 </style>
 </head>
 <body>
@@ -283,9 +313,9 @@ footer b{font-family:var(--f-head);color:var(--ink)}
   <div class="wrap grid">
     <div>
       <span class="kicker">Hossam Thomas · صانع محتوى في القاهرة</span>
-      <h1>حسام توماس — محتوى فيديو عربي من الفكرة للنشر</h1>
+      <h1><span class="nm">حسام توماس</span><span class="ln">محتوى فيديو عربي</span><span class="ln">من الفكرة للنشر</span></h1>
       <p class="lead">أكتب السكريبت، أصوّر، وأمنتج فيديو للبراندات والمطاعم والمحلات — لحد النسخة الجاهزة للنشر.</p>
-      <p class="meta">حسام توماس · متاح للشغل والتدريب</p>
+      <p class="meta">متاح للشغل والتدريب · القاهرة</p>
       <div class="acts">
         <a class="btn btn-primary" href="#work">شوف الشغل</a>
         <a class="btn" href="contact.html">كلّمني</a>
@@ -298,12 +328,9 @@ footer b{font-family:var(--f-head);color:var(--ink)}
   </div>
 </section>
 
-<div class="facts">
+<div class="oneline">
   <div class="wrap">
-    <div><b>٢٩</b><span>فيديو منشور</span></div>
-    <div><b>Forward</b><span>برنامج McKinsey.org</span></div>
-    <div><b>مطبعة</b><span>خبرة جرافيك</span></div>
-    <div><b>كاميرا</b><span>تصوير وإضاءة</span></div>
+    <p>٢٩ فيديو منشور · برنامج Forward من McKinsey.org · خبرة جرافيك في مطبعة · ست سنين كاميرا</p>
   </div>
 </div>
 
@@ -333,17 +360,16 @@ footer b{font-family:var(--f-head);color:var(--ink)}
   <div class="wrap">
     <h2>بشتغل إيه</h2>
     <p class="sub">كل خطوة في الفيديو بإيدي — من أول فكرة لملف جاهز للنشر.</p>
-    <div class="does">
-      <div class="card c"><div class="n">01</div><h3>فيديو من الفكرة للنشر</h3><p>فكرة، نص، تصوير، مونتاج، وتسليم جاهز للمنصة.</p></div>
-      <div class="card c"><div class="n">02</div><h3>كتابة وسكريبت</h3><p>عنوان، سكريبت، وكابشن — عربي بسيط يوصل من غير لف.</p></div>
-      <div class="card c"><div class="n">03</div><h3>تصوير وإضاءة</h3><p>كاميرا وموبايل، إضاءة وتكوين كادر، وتجهيز مكان التصوير.</p></div>
-      <div class="card c"><div class="n">04</div><h3>مونتاج وصوت</h3><p>إيقاع، قطع، تايتلات، موسيقى، ومعالجة صوت نظيفة.</p></div>
-      <div class="card c"><div class="n">05</div><h3>جرافيك وريتوش</h3><p>تصميم للطباعة والسوشيال، وريتوش بورتريه على Photoshop.</p></div>
+    <div class="talk">
+      <p>بكتب الفكرة والسكريبت الأول، وبعد كده بمسك الكاميرا.</p>
+      <p>بصوّر بكاميرا أو موبايل، وأجهّز الإضاءة والكادر بنفسي.</p>
+      <p>بقطّع وأمنتج، وأظبط الإيقاع والصوت والموسيقى.</p>
+      <p>بعمل الجرافيك والريتوش لو المشروع محتاج.</p>
+      <p>وفي الآخر بسلّم فايل جاهز للنشر على المنصة.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="work" class="divided">
+<section id="work" class="divided alt">
   <div class="wrap">
     <h2>شغل منشور</h2>
     <p class="sub">فيديوهات على قناتي في يوتيوب — كتابة وتصوير ومونتاج.</p>
