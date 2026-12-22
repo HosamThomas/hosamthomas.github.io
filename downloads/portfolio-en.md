@@ -1,8 +1,15 @@
 # Hossam Thomas — Portfolio
 
-## Hossam ThomasArabic video content,from idea to publish
+> Hossam Thomas — On-camera content creator
+> Cairo, Egypt · open to work and internships
+> +20 10 2648 8224 · hosamthomas5@gmail.com · https://hosamthomas.github.io
+> YouTube youtube.com/@HosamThomas · Instagram instagram.com/hosamthomas
 
-I write the script, shoot it and edit it for brands, restaurants and local businesses, all the way to a publish-ready cut.
+**Hossam Thomas**
+
+Arabic video content — from idea to publish
+
+On-camera content creator for brands and companies. I present the content — from idea and script to camera.
 
 Open to work and internships · Cairo
 
@@ -34,41 +41,41 @@ The full story — the name, the gear that was lost, and the work it taught me �
 
 Album · 43 photos
 
-## What I do
+## How I work
 
-Every step is mine, from the first idea to a file that is ready to publish.
+The content is what I present — shooting, editing and design are tools I use along the way.
 
-I write the idea and the script first, then pick up the camera.
+We shape the idea and the script together, then I go on camera and present the content.
 
-I shoot on a camera or a phone, and set the light and the frame myself.
+Lighting, framing and shooting are tools I use — not a service I hand off to someone else.
 
-I cut and edit, and tune the rhythm, the sound and the music.
+Editing, rhythm and sound are tuned with me until the cut is ready to publish.
 
-I do the graphics and the retouching when the project needs it.
+Graphics and retouching are tools too, used when the content needs them.
 
-Then I hand over a file that is ready to publish.
+Then the content goes out under the brand's name — with me on camera.
 
 ## Published work
 
-Videos on my YouTube channel, written, shot and edited by me.
+Videos on my YouTube channel — I present them.
 
 ### ليه ناس كتير بتفشل بسبب محتوى تطوير الذات؟
 
-Idea, script, shoot, edit
+Presented
 
 ### إيه اللي اتغير فينا؟ وليه بقينا تايهين كده؟
 
-Idea, script, shoot, edit
+Presented
 
 ### الفشل مش عيب… العيب إنك ما تفشلش
 
-Idea, script, shoot, edit
+Presented
 
 ### متضيعش رمضان زي كل سنة… شوف الفيديو ده
 
-Idea, script, shoot, edit
+Presented
 
-The channel holds 29 videos, with short-form work on TikTok and Instagram too.
+The channel holds 29 videos , with short-form work on TikTok and Instagram too.
 
 ## Reels
 
@@ -92,7 +99,7 @@ Ten certificates, each with its own image. Open one to see the original PDF.
 
 Tools: ChatGPT · Gemini · Flow · Claude · Instinct · prompt writing
 
-### McKinsey.org Forward programCompletion badge
+### McKinsey.org Forward program Completion badge
 
 McKinsey.org · 11 December 2026
 
