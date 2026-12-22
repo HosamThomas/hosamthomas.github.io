@@ -765,12 +765,6 @@ window.SITE_DATA = {
   "profile": "",
   "links": [
    {
-    "id": "lpf",
-    "kind": "portfolio",
-    "label": "أعمالي (بورتفوليو)",
-    "url": "https://hosamthomas.github.io/portfolio.html"
-   },
-   {
     "id": "l2",
     "kind": "instagram",
     "label": "Instagram",
