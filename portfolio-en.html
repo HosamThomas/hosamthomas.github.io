@@ -143,10 +143,15 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   .top nav a:not(.cta){display:none}
 }
 /* download bar (added; same palette as the page) */
-.dlbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);width:100%}
-.dlb-lbl{font-weight:700;font-size:14px;color:var(--ink2)}
-.dlb-row{display:inline-flex;align-items:center;gap:6px}
-.dlb-row b{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em}
+.dlbar{position:relative;display:inline-block}
+.dlbar>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:9px;font-family:var(--f-body);font-weight:700;font-size:16px;padding:11px 20px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);transition:transform .15s}
+.dlbar>summary::-webkit-details-marker{display:none}
+.dlbar>summary:hover{transform:translateY(-2px) rotate(-.6deg)}
+.dlbar>summary::after{content:"";width:7px;height:7px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(45deg) translateY(-1px);transition:transform .15s}
+.dlbar[open]>summary::after{transform:rotate(-135deg) translateY(-1px)}
+.dlb-panel{position:absolute;z-index:60;top:calc(100% + 8px);inset-inline-start:0;background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(36,26,46,.16);padding:12px 14px;display:grid;gap:9px;white-space:nowrap}
+.dlb-row{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
+.dlb-row b{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em;min-width:30px;text-align:center}
 .dlbar a{font-weight:700;font-size:13px;text-decoration:none;padding:6px 10px;border:1.5px solid var(--line);border-radius:9px;color:var(--ink);transition:background .15s,border-color .15s}
 .dlbar a:hover{background:rgba(91,42,134,.08);border-color:var(--purple)}
 </style>
@@ -177,21 +182,23 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
         <a class="btn primary" href="#work">See the work</a>
         <a class="btn gold" href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">YouTube</a>
         <a class="btn" href="contact.html">Contact</a>
-        <div class="dlbar" id="downloads">
-          <span class="dlb-lbl">Download the portfolio</span>
-          <span class="dlb-row"><b>AR</b>
+        <details class="dlbar" id="downloads">
+          <summary>Download the portfolio</summary>
+          <div class="dlb-panel">
+            <span class="dlb-row"><b>AR</b>
             <a href="downloads/portfolio-ar.pdf" download="Hossam-Thomas-Portfolio-AR.pdf">PDF</a>
             <a href="downloads/portfolio-ar.docx" download="Hossam-Thomas-CV-AR.docx">DOCX</a>
             <a href="downloads/portfolio-ar.txt" download="Hossam-Thomas-Portfolio-AR.txt">TXT</a>
             <a href="downloads/portfolio-ar.md" download="Hossam-Thomas-Portfolio-AR.md">MD</a>
           </span>
-          <span class="dlb-row"><b>EN</b>
+            <span class="dlb-row"><b>EN</b>
             <a href="downloads/portfolio-en.pdf" download="Hossam-Thomas-Portfolio-EN.pdf">PDF</a>
             <a href="downloads/portfolio-en.docx" download="Hossam-Thomas-CV-EN.docx">DOCX</a>
             <a href="downloads/portfolio-en.txt" download="Hossam-Thomas-Portfolio-EN.txt">TXT</a>
             <a href="downloads/portfolio-en.md" download="Hossam-Thomas-Portfolio-EN.md">MD</a>
           </span>
-        </div>
+          </div>
+        </details>
       </div>
     </div>
     <div class="portrait">
