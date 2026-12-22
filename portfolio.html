@@ -142,6 +142,15 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   .facts div:nth-child(3){border-inline-start:0}
   .top nav a:not(.cta){display:none}
 }
+
+.proj{display:grid;grid-template-columns:1.02fr 1fr;gap:26px;align-items:center;background:#fff;border:1px solid rgba(91,42,134,.12);border-radius:18px;padding:16px;box-shadow:0 12px 34px rgba(91,42,134,.07)}
+.proj-shot{display:block;border-radius:12px;overflow:hidden;background:#12100e}
+.proj-shot img{display:block;width:100%;height:auto}
+.proj-txt h3{font-size:24px;margin:6px 0 8px;color:var(--ink)}
+.proj-txt p{font-size:15.5px;line-height:1.85;color:var(--ink2);margin:0 0 8px}
+.proj-note{font-weight:700;color:var(--purple) !important;font-size:14.5px !important}
+.proj-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+@media(max-width:820px){.proj{grid-template-columns:1fr;gap:16px}}
 </style>
 </head>
 <body>
@@ -242,11 +251,20 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   <div class="wrap">
     <h2><span class="u">مشاريع</span></h2>
     <p class="sub">حاجات بعملها بنفسي من أول الفكرة للتنفيذ.</p>
-    <div class="does">
-      <div class="c">
-        <div class="n">01</div>
-        <h3>موقع حجز أونلاين للحلاقين</h3>
-        <p>مشروع شخصي: موقع بيسمح للعميل يحجز ميعاد، ويتابع حسابه، ويشوف الخدمات والحلاقين المتاحين.</p>
+    <div class="proj">
+      <a class="proj-shot" href="https://hossam-booking.surge.sh/" target="_blank" rel="noopener">
+        <img src="assets/pf/booking-hero.jpg" alt="صفحة موقع حجز محلات الحلاقة" loading="lazy">
+      </a>
+      <div class="proj-txt">
+        <span class="tag">مشروع · موقع على النت</span>
+        <h3>موقع حجز لمحلات الحلاقة</h3>
+        <p>صفحة بيع وحجز عربية لمحلات الحلاقة: الزبون يفتح اللينك من موبايله، يختار الخدمة والحلاق والوقت، وياخد رقمه في الدور — من غير حساب ولا تسجيل ولا تطبيق يتنزّل. والحلاق من موبايله شايف حجوزات النهاردة، والفلوس اللي اتاخدت، والتقارير والمصروفات، وبيجيله إشعار بالحجز أو الإلغاء.</p>
+        <p class="proj-note">موقعين تجريبيين شغالين دلوقتي — تقدر تحجز فيهم من موبايلك.</p>
+        <div class="proj-links">
+          <a class="btn primary" href="https://hossam-booking.surge.sh/" target="_blank" rel="noopener">صفحة المشروع</a>
+          <a class="btn" href="https://thomas-barber.pages.dev" target="_blank" rel="noopener">موقع توماس</a>
+          <a class="btn" href="https://shlpy.pages.dev" target="_blank" rel="noopener">موقع شلبي</a>
+        </div>
       </div>
     </div>
   </div>
