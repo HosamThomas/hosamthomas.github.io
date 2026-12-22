@@ -17,7 +17,7 @@ Open to work and internships · Cairo
 
 ## Who I am
 
-An Egyptian content creator, and I make video from start to finish.
+An Egyptian content creator. I present the content myself, on camera.
 
 I started with shooting: six years with a camera taught me light and framing. Then graphic design in a print shop, then content creation. Before all of that came years of hands-on work in factories, workshops and sales, which taught me to finish the job whatever it takes.
 
@@ -79,7 +79,7 @@ The channel holds 29 videos , with short-form work on TikTok and Instagram too.
 
 ## Reels
 
-The last four reels on Instagram — idea, shoot, edit.
+The last four reels on Instagram — presented by me.
 
 More reels on Instagram — @hosamthomas
 
