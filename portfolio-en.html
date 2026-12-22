@@ -334,6 +334,18 @@ html.js .reveal.in{opacity:1;transform:none}
 .btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
 .note-char{display:block;width:100%;max-width:168px;height:auto;margin:0 auto 16px;border-radius:12px}
+
+.acts{flex-wrap:wrap}
+.dlbar{flex:1 0 100%;width:100%;margin-top:14px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:7px}
+.dlbar .row{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:13px}
+.dlbar .lbl{font-weight:700;font-size:12.5px;color:var(--muted);min-width:38px}
+.dlbar a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0 10px;border:1px solid var(--line-strong);
+  border-radius:8px;font-size:12.5px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--paper);
+  transition:background .18s ease,border-color .18s ease,color .18s ease}
+.dlbar a:hover{border-color:var(--purple);color:var(--purple)}
+.dlbar a:active{transform:translateY(1px)}
+.dlbar a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:560px){.dlbar .row{gap:5px}.dlbar a{padding:0 8px}}
 </style>
 </head>
 <body>
@@ -370,7 +382,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-off
       <div class="acts">
         <a class="btn btn-primary" href="#work">See the work</a>
         <a class="btn" href="contact.html">Contact</a>
-        <a class="link-sm" href="portfolio.pdf" download>Download portfolio PDF</a>
+        <div class="dlbar" id="downloads">
+          <div class="row"><span class="lbl">عربي</span>
+            <a href="downloads/portfolio-ar.pdf" download="Hossam-Thomas-Portfolio-AR.pdf">PDF</a>
+            <a href="downloads/portfolio-ar.docx" download="Hossam-Thomas-CV-AR.docx">DOCX</a>
+            <a href="downloads/portfolio-ar.txt" download="Hossam-Thomas-Portfolio-AR.txt">TXT</a>
+            <a href="downloads/portfolio-ar.md" download="Hossam-Thomas-Portfolio-AR.md">MD</a>
+          </div>
+          <div class="row"><span class="lbl">EN</span>
+            <a href="downloads/portfolio-en.pdf" download="Hossam-Thomas-Portfolio-EN.pdf">PDF</a>
+            <a href="downloads/portfolio-en.docx" download="Hossam-Thomas-CV-EN.docx">DOCX</a>
+            <a href="downloads/portfolio-en.txt" download="Hossam-Thomas-Portfolio-EN.txt">TXT</a>
+            <a href="downloads/portfolio-en.md" download="Hossam-Thomas-Portfolio-EN.md">MD</a>
+          </div>
+        </div>
       </div>
     </div>
     <figure class="portrait">
@@ -674,7 +699,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-off
     <div class="contact-acts">
       <a class="btn btn-primary" href="contact.html">Contact</a>
       <a class="btn" href="mailto:hosamthomas5@gmail.com">hosamthomas5@gmail.com</a>
-      <a class="btn" href="portfolio.pdf" download>Download portfolio PDF</a>
+      <a class="btn" href="#downloads">Download portfolio PDF</a>
     </div>
     <div class="socials">
       <a href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">YouTube</a>
