@@ -1,0 +1,14 @@
+{
+  "name": "حسام توماس — Hossam Thomas",
+  "short_name": "حسام توماس",
+  "lang": "ar",
+  "start_url": "portfolio.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf7ee",
+  "theme_color": "#5b2a86",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

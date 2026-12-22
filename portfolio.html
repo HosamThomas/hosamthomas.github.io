@@ -52,6 +52,11 @@
  "primaryImageOfPage":"https://hosamthomas.github.io/assets/pf/og.jpg"}
 ]}
 </script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/kufi-black.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/sans-regular.woff" as="font" type="font/woff" crossorigin>
 <style>
@@ -283,6 +288,54 @@ h1 .ln{display:block}
   #what h2,#what .sub,#what .talk{grid-column:1;grid-row:auto}
   #what .talk{margin-top:12px}
 }
+
+/* certificate list */
+.certs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.cthumb{display:block;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;background:#fff}
+.cthumb img{width:100%;height:auto;display:block}
+.crow h3{font-family:var(--f-head);font-weight:700;font-size:16px;line-height:1.55;margin:0 0 3px;color:var(--ink)}
+.crow .cmeta{margin:0;font-size:13px;color:var(--muted)}
+.crow .cbtn{margin:0;white-space:nowrap;padding:9px 16px}
+html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
+html.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:560px){
+  .crow{grid-template-columns:74px minmax(0,1fr);gap:14px;padding:12px 0}
+  .crow .cbtn{grid-column:1 / -1;text-align:center;padding:9px 10px}
+  .crow h3{font-size:15px}
+}
+
+/* stories + album */
+#stories .stories-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:start}
+.story{border-top:1px solid var(--line);padding:16px 0}
+.story:last-child{border-bottom:1px solid var(--line)}
+.story .lbl{display:block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-bottom:7px}
+.story p{margin:0;font-size:17px;line-height:1.85;color:var(--ink);max-width:56ch}
+.story-note{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.story-note p{font-size:14.5px;line-height:1.8;color:var(--muted);margin:0 0 14px}
+.gal-lbl{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--gold);margin:30px 0 12px}
+.gal{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+.gal a{display:block;aspect-ratio:1;border-radius:6px;overflow:hidden;background:#f1e9da}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.gal a:hover img{transform:scale(1.05)}
+@media(max-width:860px){
+  #stories .stories-grid{grid-template-columns:1fr;gap:26px}
+  .gal{grid-template-columns:repeat(4,1fr);gap:6px}
+  .story p{font-size:16px}
+}
+
+/* icons + motion + controls */
+.portrait{transition:transform .25s ease}
+@media(prefers-reduced-motion:no-preference){
+  .portrait{opacity:0;animation:pfIn .8s ease .05s forwards}
+  @keyframes pfIn{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+}
+.btn,.cbtn,.link-sm,.lang a,nav.menu a{transition:background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
+.btn:active,.cbtn:active{transform:translateY(1px)}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.note-char{display:block;width:100%;max-width:168px;height:auto;margin:0 auto 16px;border-radius:12px}
 </style>
 </head>
 <body>
@@ -353,6 +406,71 @@ h1 .ln{display:block}
         <a href="contact.html">كلّمني <span>صفحة التواصل</span></a>
       </div>
     </aside>
+  </div>
+</section>
+
+<section id="stories" class="divided">
+  <div class="wrap">
+    <h2>حكايات</h2>
+    <p class="sub">مش سيرة ذاتية — حاجات حصلت فعلاً، وبتشرح شكل الشغل عندي.</p>
+    <div class="stories-grid">
+      <div class="stories">
+        <div class="story reveal"><span class="lbl">اسم توماس</span><p>كنت شغال في التصوير في شركة، وتحت مكان الشغل كان فيه مطعم اسمه توماس. في يوم كلاينت فهم غلط وافتكر إن اسمي أنا توماس — والاسم لزق. أنا حسام، بس أغلب الناس تعرفني باسم توماس.</p></div>
+        <div class="story reveal"><span class="lbl">ست سنين تصوير</span><p>اشتغلت في التصوير حوالي ست سنين، وجمعت كاميرات وعدسات ومعدات، واحدة ورا التانية. وفي حادثة، ضاعت مني المعدات كلها، وعدّيت بعدها بفترة صعبة وقفت فيها أنزّل صور على النت.</p></div>
+        <div class="story reveal"><span class="lbl">سبعة صنايع</span><p>اشتغلت في حاجات كتير أوي: مصانع ألومنيوم وزجاج ومناديل وتغليف بسكويت وشوكولاتة، وشغل بالإيد في ورش، وبيع، وبعدها الكاميرا والكمبيوتر. ده اللي علّمني أخلّص الشغل مهما كان.</p></div>
+      </div>
+      <aside class="story-note reveal">
+        <img class="note-char" src="assets/u/char-thomas.webp" width="420" height="560" alt="شخصية توماس الكرتونية" loading="lazy">
+        <p>الحكاية كاملة — الاسم، والمعدات اللي ضاعت، والشغل اللي اتعلمت منه — موجودة في صفحة حكايتي.</p>
+        <a class="btn" href="index.html">اقرأ الحكاية كاملة</a>
+      </aside>
+    </div>
+    <p class="gal-lbl">الألبوم · ٤٣ صورة</p>
+    <div class="gal">
+      <a href="assets/u/as_u2cots-hosamthomas-post-DKmyIgHoQv3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/01.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 1" loading="lazy"></a>
+      <a href="assets/u/as_pd55uu-image-048256b6.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/02.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 2" loading="lazy"></a>
+      <a href="assets/u/as_fq61t9-image-0815e10b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/03.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 3" loading="lazy"></a>
+      <a href="assets/u/as_xvvpfk-image-0dc6c9d2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/04.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 4" loading="lazy"></a>
+      <a href="assets/u/as_3nxmfr-image-0e5e1ac2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/05.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 5" loading="lazy"></a>
+      <a href="assets/u/as_ng03v0-image-1538757b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/06.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 6" loading="lazy"></a>
+      <a href="assets/u/as_j519zf-image-159cf718.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/07.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 7" loading="lazy"></a>
+      <a href="assets/u/as_chykf9-image-15d60576.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/08.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 8" loading="lazy"></a>
+      <a href="assets/u/as_4x9n83-image-250eb938.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/09.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 9" loading="lazy"></a>
+      <a href="assets/u/as_xwyii2-image-27c473b5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/10.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 10" loading="lazy"></a>
+      <a href="assets/u/as_1477f1-image-2ca043d0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/11.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 11" loading="lazy"></a>
+      <a href="assets/u/as_nnllci-image-2eaf5cb0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/12.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 12" loading="lazy"></a>
+      <a href="assets/u/as_lzi0ml-image-3df060ee.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/13.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 13" loading="lazy"></a>
+      <a href="assets/u/as_0njwox-image-3ee2905e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/14.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 14" loading="lazy"></a>
+      <a href="assets/u/as_mydzg0-image-4535ad62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/15.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 15" loading="lazy"></a>
+      <a href="assets/u/as_0g62j8-image-4bb49543.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/16.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 16" loading="lazy"></a>
+      <a href="assets/u/as_smr5nk-image-50f7aa53.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/17.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 17" loading="lazy"></a>
+      <a href="assets/u/as_r76bgf-image-559fbc43.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/18.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 18" loading="lazy"></a>
+      <a href="assets/u/as_ay8899-image-55d18c41.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/19.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 19" loading="lazy"></a>
+      <a href="assets/u/as_z5ncdi-image-5cb21368.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/20.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 20" loading="lazy"></a>
+      <a href="assets/u/as_rmdxzg-image-6bb09c26.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/21.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 21" loading="lazy"></a>
+      <a href="assets/u/as_wevmh1-image-73a5468c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/22.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 22" loading="lazy"></a>
+      <a href="assets/u/as_su7f97-image-7b8a1c72.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/23.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 23" loading="lazy"></a>
+      <a href="assets/u/as_42zk88-image-8af425d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/24.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 24" loading="lazy"></a>
+      <a href="assets/u/as_poau9d-image-8d48d0ce.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/25.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 25" loading="lazy"></a>
+      <a href="assets/u/as_02xmnp-image-97cf53ec.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/26.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 26" loading="lazy"></a>
+      <a href="assets/u/as_q61dqc-image-99871630.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/27.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 27" loading="lazy"></a>
+      <a href="assets/u/as_uo4k3c-image-a12e13a3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/28.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 28" loading="lazy"></a>
+      <a href="assets/u/as_3l07jf-image-a3defa62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/29.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 29" loading="lazy"></a>
+      <a href="assets/u/as_4biokq-image-b19f1e77.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/30.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 30" loading="lazy"></a>
+      <a href="assets/u/as_got2di-image-b2ececf5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/31.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 31" loading="lazy"></a>
+      <a href="assets/u/as_gnkbu6-image-b6e080bc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/32.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 32" loading="lazy"></a>
+      <a href="assets/u/as_s47wey-image-b76c54d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/33.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 33" loading="lazy"></a>
+      <a href="assets/u/as_4fuewq-image-c079dc12.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/34.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 34" loading="lazy"></a>
+      <a href="assets/u/as_rhf9ux-image-c09afced.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/35.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 35" loading="lazy"></a>
+      <a href="assets/u/as_anmvqy-image-c20f1fcc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/36.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 36" loading="lazy"></a>
+      <a href="assets/u/as_t8xw4x-image-cd21d263.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/37.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 37" loading="lazy"></a>
+      <a href="assets/u/as_dazens-image-ce953837.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/38.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 38" loading="lazy"></a>
+      <a href="assets/u/as_lyuu8p-image-cf0bc605.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/39.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 39" loading="lazy"></a>
+      <a href="assets/u/as_e1eege-image-e5f28c3c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/40.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 40" loading="lazy"></a>
+      <a href="assets/u/as_j4qk46-image-f363d36e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/41.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 41" loading="lazy"></a>
+      <a href="assets/u/as_3p2kik-image-f673d8fa.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/42.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 42" loading="lazy"></a>
+      <a href="assets/u/as_72ovh2-image-f9e7cf8b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/43.webp" width="220" height="220" alt="صورة من أرشيف حسام توماس 43" loading="lazy"></a>
+    </div>
   </div>
 </section>
 
@@ -460,7 +578,7 @@ h1 .ln{display:block}
       <span>بستخدمها في شغل حقيقي — موقع الحجز والبورتفوليو ده اتبنوا بيها.</span>
     </div>
 
-    <div class="certband">
+    <div class="certband reveal">
       <a class="cband-img" href="assets/certs/forward.pdf" target="_blank" rel="noopener">
         <img src="assets/certs/forward.webp" width="900" height="695" alt="شهادة برنامج Forward من McKinsey.org" loading="lazy">
       </a>
@@ -476,63 +594,80 @@ h1 .ln{display:block}
     </div>
 
     <div class="certs">
-      <article class="cert">
-        <a class="cimg" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener"><img src="assets/certs/fan-senaa.webp" width="900" height="636" alt="شهادة فن صناعة المحتوى" loading="lazy"></a>
-        <h3>فن صناعة المحتوى</h3>
-        <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener"><img src="assets/certs/fan-senaa.webp" width="900" height="636" alt="شهادة فن صناعة المحتوى" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>فن صناعة المحتوى</h3>
+          <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener"><img src="assets/certs/comedy-writing.webp" width="900" height="636" alt="شهادة Comedy Writing" loading="lazy"></a>
-        <h3>Comedy Writing</h3>
-        <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener"><img src="assets/certs/comedy-writing.webp" width="900" height="636" alt="شهادة Comedy Writing" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Comedy Writing</h3>
+          <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener"><img src="assets/certs/origins-scriptwriting.webp" width="900" height="636" alt="شهادة The Origins Of Scriptwriting" loading="lazy"></a>
-        <h3>The Origins Of Scriptwriting</h3>
-        <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener"><img src="assets/certs/origins-scriptwriting.webp" width="900" height="636" alt="شهادة The Origins Of Scriptwriting" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>The Origins Of Scriptwriting</h3>
+          <p class="cmeta">إسلام حسين · ١٧ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener"><img src="assets/certs/reels-scratch-screen.webp" width="900" height="636" alt="شهادة Reels From Scratch To Screen" loading="lazy"></a>
-        <h3>Reels From Scratch To Screen</h3>
-        <p class="cmeta">إسلام حسين · ١٨ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener"><img src="assets/certs/reels-scratch-screen.webp" width="900" height="636" alt="شهادة Reels From Scratch To Screen" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Reels From Scratch To Screen</h3>
+          <p class="cmeta">إسلام حسين · ١٨ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-1.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ١" loading="lazy"></a>
-        <h3>أساسيات الكتابة ١</h3>
-        <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-1.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ١" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>أساسيات الكتابة ١</h3>
+          <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-2.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ٢" loading="lazy"></a>
-        <h3>أساسيات الكتابة ٢</h3>
-        <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-2.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ٢" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>أساسيات الكتابة ٢</h3>
+          <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-3.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ٣" loading="lazy"></a>
-        <h3>أساسيات الكتابة ٣</h3>
-        <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-3.webp" width="900" height="636" alt="شهادة أساسيات الكتابة ٣" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>أساسيات الكتابة ٣</h3>
+          <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener"><img src="assets/certs/content-secrets.webp" width="900" height="636" alt="شهادة Content Secrets | Easy Trending Guide" loading="lazy"></a>
-        <h3>Content Secrets | Easy Trending Guide</h3>
-        <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener"><img src="assets/certs/content-secrets.webp" width="900" height="636" alt="شهادة Content Secrets | Easy Trending Guide" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Content Secrets | Easy Trending Guide</h3>
+          <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener"><img src="assets/certs/low-budget.webp" width="900" height="636" alt="شهادة Low Budget Content Creation" loading="lazy"></a>
-        <h3>Low Budget Content Creation</h3>
-        <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener"><img src="assets/certs/low-budget.webp" width="900" height="636" alt="شهادة Low Budget Content Creation" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Low Budget Content Creation</h3>
+          <p class="cmeta">إسلام حسين · ٢١ سبتمبر ٢٠٢٦</p>
+        </div>
         <a class="cbtn" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener">افتح الشهادة</a>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
 <section id="contact" class="divided">
   <div class="wrap">
@@ -565,6 +700,19 @@ h1 .ln{display:block}
 if(p==='en'&&!en){location.replace('portfolio-en.html');return}
 if(p==='ar'&&en){location.replace('portfolio.html');return}}catch(e){}
 try{document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('pf-lang',a.getAttribute('hreflang'))}catch(e){}})})}catch(e){}})();
+</script>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+var els=[].slice.call(document.querySelectorAll('.reveal'));
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+els.forEach(function(e){io.observe(e)});setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},2500)})();
+</script>
+<script>
+(function(){var img=document.querySelector('.portrait img');
+if(!img||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var raf=false;
+window.addEventListener('scroll',function(){if(raf)return;raf=true;requestAnimationFrame(function(){var y=Math.min(window.scrollY,700);img.style.transform='translate3d(0,'+(y*-0.035).toFixed(2)+'px,0) scale(1.015)';raf=false})},{passive:true})})();
 </script>
 </body>
 </html>

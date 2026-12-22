@@ -50,6 +50,11 @@
  "primaryImageOfPage":"https://hosamthomas.github.io/assets/pf/og.jpg"}
 ]}
 </script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/kufi-black.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/sans-regular.woff" as="font" type="font/woff" crossorigin>
 <style>
@@ -281,6 +286,54 @@ h1 .ln{display:block}
   #what h2,#what .sub,#what .talk{grid-column:1;grid-row:auto}
   #what .talk{margin-top:12px}
 }
+
+/* certificate list */
+.certs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.cthumb{display:block;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;background:#fff}
+.cthumb img{width:100%;height:auto;display:block}
+.crow h3{font-family:var(--f-head);font-weight:700;font-size:16px;line-height:1.55;margin:0 0 3px;color:var(--ink)}
+.crow .cmeta{margin:0;font-size:13px;color:var(--muted)}
+.crow .cbtn{margin:0;white-space:nowrap;padding:9px 16px}
+html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
+html.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:560px){
+  .crow{grid-template-columns:74px minmax(0,1fr);gap:14px;padding:12px 0}
+  .crow .cbtn{grid-column:1 / -1;text-align:center;padding:9px 10px}
+  .crow h3{font-size:15px}
+}
+
+/* stories + album */
+#stories .stories-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:start}
+.story{border-top:1px solid var(--line);padding:16px 0}
+.story:last-child{border-bottom:1px solid var(--line)}
+.story .lbl{display:block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-bottom:7px}
+.story p{margin:0;font-size:17px;line-height:1.85;color:var(--ink);max-width:56ch}
+.story-note{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.story-note p{font-size:14.5px;line-height:1.8;color:var(--muted);margin:0 0 14px}
+.gal-lbl{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--gold);margin:30px 0 12px}
+.gal{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+.gal a{display:block;aspect-ratio:1;border-radius:6px;overflow:hidden;background:#f1e9da}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.gal a:hover img{transform:scale(1.05)}
+@media(max-width:860px){
+  #stories .stories-grid{grid-template-columns:1fr;gap:26px}
+  .gal{grid-template-columns:repeat(4,1fr);gap:6px}
+  .story p{font-size:16px}
+}
+
+/* icons + motion + controls */
+.portrait{transition:transform .25s ease}
+@media(prefers-reduced-motion:no-preference){
+  .portrait{opacity:0;animation:pfIn .8s ease .05s forwards}
+  @keyframes pfIn{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+}
+.btn,.cbtn,.link-sm,.lang a,nav.menu a{transition:background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
+.btn:active,.cbtn:active{transform:translateY(1px)}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.note-char{display:block;width:100%;max-width:168px;height:auto;margin:0 auto 16px;border-radius:12px}
 </style>
 </head>
 <body>
@@ -351,6 +404,71 @@ h1 .ln{display:block}
         <a href="contact.html">Contact <span>Contact page</span></a>
       </div>
     </aside>
+  </div>
+</section>
+
+<section id="stories" class="divided">
+  <div class="wrap">
+    <h2>Stories</h2>
+    <p class="sub">Not a CV — things that actually happened, and that explain how I work.</p>
+    <div class="stories-grid">
+      <div class="stories">
+        <div class="story reveal"><span class="lbl">The name</span><p>I was working in photography at a company, and under the office there was a restaurant called Thomas. One day a client misunderstood and thought my name was Thomas, and the name stuck. I am Hossam, but most people know me as Thomas.</p></div>
+        <div class="story reveal"><span class="lbl">Six years of shooting</span><p>I worked in photography for about six years, collecting cameras, lenses and gear one after another. Then one incident took all of it, and the months that followed were hard; I stopped posting photos for a while.</p></div>
+        <div class="story reveal"><span class="lbl">Seven trades</span><p>I have worked a lot of jobs: aluminium, glass, tissue, biscuit and chocolate packaging factories, hands-on work in workshops, sales, and then the camera and the computer. That is what taught me to finish a job whatever it takes.</p></div>
+      </div>
+      <aside class="story-note reveal">
+        <img class="note-char" src="assets/u/char-thomas.webp" width="420" height="560" alt="The Thomas character illustration" loading="lazy">
+        <p>The full story — the name, the gear that was lost, and the work it taught me — lives on my story page.</p>
+        <a class="btn" href="index.html">Read the full story</a>
+      </aside>
+    </div>
+    <p class="gal-lbl">Album · 43 photos</p>
+    <div class="gal">
+      <a href="assets/u/as_u2cots-hosamthomas-post-DKmyIgHoQv3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/01.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 1" loading="lazy"></a>
+      <a href="assets/u/as_pd55uu-image-048256b6.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/02.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 2" loading="lazy"></a>
+      <a href="assets/u/as_fq61t9-image-0815e10b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/03.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 3" loading="lazy"></a>
+      <a href="assets/u/as_xvvpfk-image-0dc6c9d2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/04.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 4" loading="lazy"></a>
+      <a href="assets/u/as_3nxmfr-image-0e5e1ac2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/05.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 5" loading="lazy"></a>
+      <a href="assets/u/as_ng03v0-image-1538757b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/06.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 6" loading="lazy"></a>
+      <a href="assets/u/as_j519zf-image-159cf718.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/07.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 7" loading="lazy"></a>
+      <a href="assets/u/as_chykf9-image-15d60576.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/08.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 8" loading="lazy"></a>
+      <a href="assets/u/as_4x9n83-image-250eb938.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/09.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 9" loading="lazy"></a>
+      <a href="assets/u/as_xwyii2-image-27c473b5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/10.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 10" loading="lazy"></a>
+      <a href="assets/u/as_1477f1-image-2ca043d0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/11.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 11" loading="lazy"></a>
+      <a href="assets/u/as_nnllci-image-2eaf5cb0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/12.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 12" loading="lazy"></a>
+      <a href="assets/u/as_lzi0ml-image-3df060ee.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/13.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 13" loading="lazy"></a>
+      <a href="assets/u/as_0njwox-image-3ee2905e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/14.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 14" loading="lazy"></a>
+      <a href="assets/u/as_mydzg0-image-4535ad62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/15.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 15" loading="lazy"></a>
+      <a href="assets/u/as_0g62j8-image-4bb49543.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/16.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 16" loading="lazy"></a>
+      <a href="assets/u/as_smr5nk-image-50f7aa53.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/17.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 17" loading="lazy"></a>
+      <a href="assets/u/as_r76bgf-image-559fbc43.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/18.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 18" loading="lazy"></a>
+      <a href="assets/u/as_ay8899-image-55d18c41.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/19.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 19" loading="lazy"></a>
+      <a href="assets/u/as_z5ncdi-image-5cb21368.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/20.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 20" loading="lazy"></a>
+      <a href="assets/u/as_rmdxzg-image-6bb09c26.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/21.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 21" loading="lazy"></a>
+      <a href="assets/u/as_wevmh1-image-73a5468c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/22.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 22" loading="lazy"></a>
+      <a href="assets/u/as_su7f97-image-7b8a1c72.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/23.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 23" loading="lazy"></a>
+      <a href="assets/u/as_42zk88-image-8af425d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/24.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 24" loading="lazy"></a>
+      <a href="assets/u/as_poau9d-image-8d48d0ce.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/25.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 25" loading="lazy"></a>
+      <a href="assets/u/as_02xmnp-image-97cf53ec.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/26.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 26" loading="lazy"></a>
+      <a href="assets/u/as_q61dqc-image-99871630.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/27.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 27" loading="lazy"></a>
+      <a href="assets/u/as_uo4k3c-image-a12e13a3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/28.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 28" loading="lazy"></a>
+      <a href="assets/u/as_3l07jf-image-a3defa62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/29.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 29" loading="lazy"></a>
+      <a href="assets/u/as_4biokq-image-b19f1e77.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/30.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 30" loading="lazy"></a>
+      <a href="assets/u/as_got2di-image-b2ececf5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/31.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 31" loading="lazy"></a>
+      <a href="assets/u/as_gnkbu6-image-b6e080bc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/32.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 32" loading="lazy"></a>
+      <a href="assets/u/as_s47wey-image-b76c54d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/33.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 33" loading="lazy"></a>
+      <a href="assets/u/as_4fuewq-image-c079dc12.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/34.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 34" loading="lazy"></a>
+      <a href="assets/u/as_rhf9ux-image-c09afced.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/35.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 35" loading="lazy"></a>
+      <a href="assets/u/as_anmvqy-image-c20f1fcc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/36.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 36" loading="lazy"></a>
+      <a href="assets/u/as_t8xw4x-image-cd21d263.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/37.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 37" loading="lazy"></a>
+      <a href="assets/u/as_dazens-image-ce953837.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/38.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 38" loading="lazy"></a>
+      <a href="assets/u/as_lyuu8p-image-cf0bc605.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/39.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 39" loading="lazy"></a>
+      <a href="assets/u/as_e1eege-image-e5f28c3c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/40.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 40" loading="lazy"></a>
+      <a href="assets/u/as_j4qk46-image-f363d36e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/41.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 41" loading="lazy"></a>
+      <a href="assets/u/as_3p2kik-image-f673d8fa.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/42.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 42" loading="lazy"></a>
+      <a href="assets/u/as_72ovh2-image-f9e7cf8b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/43.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 43" loading="lazy"></a>
+    </div>
   </div>
 </section>
 
@@ -458,7 +576,7 @@ h1 .ln{display:block}
       <span>Used on real work: the booking site and this portfolio were built with them.</span>
     </div>
 
-    <div class="certband">
+    <div class="certband reveal">
       <a class="cband-img" href="assets/certs/forward.pdf" target="_blank" rel="noopener">
         <img src="assets/certs/forward.webp" width="900" height="695" alt="Certificate: McKinsey.org Forward program — Hossam Thomas" loading="lazy">
       </a>
@@ -474,63 +592,80 @@ h1 .ln{display:block}
     </div>
 
     <div class="certs">
-      <article class="cert">
-        <a class="cimg" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener"><img src="assets/certs/fan-senaa.webp" width="900" height="636" alt="Certificate: فن صناعة المحتوى — Hossam Thomas" loading="lazy"></a>
-        <h3><span lang="ar" dir="rtl">فن صناعة المحتوى</span></h3>
-        <p class="cmeta">Islam Hussein · 17 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener"><img src="assets/certs/fan-senaa.webp" width="900" height="636" alt="Certificate: فن صناعة المحتوى — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3><span lang="ar" dir="rtl">فن صناعة المحتوى</span></h3>
+          <p class="cmeta">Islam Hussein · 17 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/fan-senaa.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener"><img src="assets/certs/comedy-writing.webp" width="900" height="636" alt="Certificate: Comedy Writing — Hossam Thomas" loading="lazy"></a>
-        <h3>Comedy Writing</h3>
-        <p class="cmeta">Islam Hussein · 17 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener"><img src="assets/certs/comedy-writing.webp" width="900" height="636" alt="Certificate: Comedy Writing — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Comedy Writing</h3>
+          <p class="cmeta">Islam Hussein · 17 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/comedy-writing.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener"><img src="assets/certs/origins-scriptwriting.webp" width="900" height="636" alt="Certificate: The Origins Of Scriptwriting — Hossam Thomas" loading="lazy"></a>
-        <h3>The Origins Of Scriptwriting</h3>
-        <p class="cmeta">Islam Hussein · 17 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener"><img src="assets/certs/origins-scriptwriting.webp" width="900" height="636" alt="Certificate: The Origins Of Scriptwriting — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>The Origins Of Scriptwriting</h3>
+          <p class="cmeta">Islam Hussein · 17 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/origins-scriptwriting.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener"><img src="assets/certs/reels-scratch-screen.webp" width="900" height="636" alt="Certificate: Reels From Scratch To Screen — Hossam Thomas" loading="lazy"></a>
-        <h3>Reels From Scratch To Screen</h3>
-        <p class="cmeta">Islam Hussein · 18 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener"><img src="assets/certs/reels-scratch-screen.webp" width="900" height="636" alt="Certificate: Reels From Scratch To Screen — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Reels From Scratch To Screen</h3>
+          <p class="cmeta">Islam Hussein · 18 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/reels-scratch-screen.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-1.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ١ — Hossam Thomas" loading="lazy"></a>
-        <h3><span lang="ar" dir="rtl">أساسيات الكتابة ١</span></h3>
-        <p class="cmeta">Islam Hussein · 21 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-1.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ١ — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3><span lang="ar" dir="rtl">أساسيات الكتابة ١</span></h3>
+          <p class="cmeta">Islam Hussein · 21 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-1.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-2.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ٢ — Hossam Thomas" loading="lazy"></a>
-        <h3><span lang="ar" dir="rtl">أساسيات الكتابة ٢</span></h3>
-        <p class="cmeta">Islam Hussein · 21 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-2.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ٢ — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3><span lang="ar" dir="rtl">أساسيات الكتابة ٢</span></h3>
+          <p class="cmeta">Islam Hussein · 21 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-2.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-3.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ٣ — Hossam Thomas" loading="lazy"></a>
-        <h3><span lang="ar" dir="rtl">أساسيات الكتابة ٣</span></h3>
-        <p class="cmeta">Islam Hussein · 21 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener"><img src="assets/certs/asasiat-3.webp" width="900" height="636" alt="Certificate: أساسيات الكتابة ٣ — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3><span lang="ar" dir="rtl">أساسيات الكتابة ٣</span></h3>
+          <p class="cmeta">Islam Hussein · 21 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/asasiat-3.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener"><img src="assets/certs/content-secrets.webp" width="900" height="636" alt="Certificate: Content Secrets — Hossam Thomas" loading="lazy"></a>
-        <h3>Content Secrets | Easy Trending Guide</h3>
-        <p class="cmeta">Islam Hussein · 21 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener"><img src="assets/certs/content-secrets.webp" width="900" height="636" alt="Certificate: Content Secrets — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Content Secrets | Easy Trending Guide</h3>
+          <p class="cmeta">Islam Hussein · 21 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/content-secrets.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
-      <article class="cert">
-        <a class="cimg" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener"><img src="assets/certs/low-budget.webp" width="900" height="636" alt="Certificate: Low Budget Content Creation — Hossam Thomas" loading="lazy"></a>
-        <h3>Low Budget Content Creation</h3>
-        <p class="cmeta">Islam Hussein · 21 September 2026</p>
+      <article class="crow reveal">
+        <a class="cthumb" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener"><img src="assets/certs/low-budget.webp" width="900" height="636" alt="Certificate: Low Budget Content Creation — Hossam Thomas" loading="lazy"></a>
+        <div class="ctxt">
+          <h3>Low Budget Content Creation</h3>
+          <p class="cmeta">Islam Hussein · 21 September 2026</p>
+        </div>
         <a class="cbtn" href="assets/certs/low-budget.pdf" target="_blank" rel="noopener">Open certificate</a>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
 <section id="contact" class="divided">
   <div class="wrap">
@@ -563,6 +698,19 @@ h1 .ln{display:block}
 if(p==='en'&&!en){location.replace('portfolio-en.html');return}
 if(p==='ar'&&en){location.replace('portfolio.html');return}}catch(e){}
 try{document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('pf-lang',a.getAttribute('hreflang'))}catch(e){}})})}catch(e){}})();
+</script>
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');
+var els=[].slice.call(document.querySelectorAll('.reveal'));
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+els.forEach(function(e){io.observe(e)});setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},2500)})();
+</script>
+<script>
+(function(){var img=document.querySelector('.portrait img');
+if(!img||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var raf=false;
+window.addEventListener('scroll',function(){if(raf)return;raf=true;requestAnimationFrame(function(){var y=Math.min(window.scrollY,700);img.style.transform='translate3d(0,'+(y*-0.035).toFixed(2)+'px,0) scale(1.015)';raf=false})},{passive:true})})();
 </script>
 </body>
 </html>
