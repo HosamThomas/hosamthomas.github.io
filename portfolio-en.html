@@ -154,254 +154,85 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 .dlb-row b{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em;min-width:30px;text-align:center}
 .dlbar a{font-weight:700;font-size:13px;text-decoration:none;padding:6px 10px;border:1.5px solid var(--line);border-radius:9px;color:var(--ink);transition:background .15s,border-color .15s}
 .dlbar a:hover{background:rgba(91,42,134,.08);border-color:var(--purple)}
-@font-face{font-family:'KufiTh';src:url('fonts/kufi-black.woff') format('woff');font-weight:900;font-display:swap}
-@font-face{font-family:'KufiTh';src:url('fonts/kufi-bold.woff') format('woff');font-weight:700;font-display:swap}
-@font-face{font-family:'SansTh';src:url('fonts/sans-regular.woff') format('woff');font-weight:400;font-display:swap}
-@font-face{font-family:'SansTh';src:url('fonts/sans-bold.woff') format('woff');font-weight:700;font-display:swap}
-:root{
-  --purple:#5b2a86; --purple-dk:#4a2170; --gold:#c9992a;
-  --cream:#fbf7ee; --paper:#fff; --ink:#221a2b; --muted:#6a6073;
-  --line:#e7dfd1; --line-strong:#d8cdb9;
-  --f-head:'KufiTh',system-ui,Tahoma,sans-serif;
-  --f-body:'SansTh',system-ui,Tahoma,sans-serif;
-  --r:14px;
-}
-.pf-import *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.85}
-.pf-import img{display:block;max-width:100%;height:auto}
-.pf-import a{color:inherit}
-.pf-import .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-.pf-import .top{position:sticky;top:0;z-index:40;background:rgba(251,247,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.pf-import .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.pf-import .brand{font-family:var(--f-head);font-weight:900;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:baseline;gap:8px;white-space:nowrap}
-.pf-import .brand small{font-family:var(--f-body);font-weight:400;font-size:12px;color:var(--muted);letter-spacing:.06em;direction:ltr}
-.pf-import [dir="ltr"] .brand small{direction:rtl;letter-spacing:0}
-.pf-import nav.menu{display:flex;align-items:center;gap:2px}
-.pf-import nav.menu a{font-size:15px;font-weight:700;text-decoration:none;padding:8px 11px;border-radius:8px;color:var(--ink);white-space:nowrap}
-.pf-import nav.menu a:hover{background:#f1e9da}
-.pf-import nav.menu a.cta{background:var(--purple);color:#fff;margin-inline-start:8px;padding:9px 16px}
-.pf-import nav.menu a.cta:hover{background:var(--purple-dk)}
-.pf-import .hero{padding:76px 0 52px}
-.pf-import .hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.pf-import .kicker{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--gold);margin-bottom:14px}
-.pf-import h1{font-family:var(--f-head);font-weight:900;font-size:clamp(30px,4.2vw,44px);line-height:1.32;margin:0 0 16px;color:var(--ink)}
-.pf-import .lead{font-size:19px;line-height:1.75;margin:0 0 10px;max-width:31em}
-.pf-import .meta{font-size:15px;color:var(--muted);margin:0 0 26px}
-.pf-import .acts{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.pf-import .btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--f-body);font-weight:700;font-size:15.5px;
+.cert-import .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.cert-import .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.cert-import .btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--f-body);font-weight:700;font-size:15.5px;
   text-decoration:none;padding:12px 22px;border-radius:10px;border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);
   transition:background .15s ease,border-color .15s ease,color .15s ease}
-.pf-import .btn:hover{border-color:var(--purple);color:var(--purple)}
-.pf-import .btn-primary{background:var(--purple);border-color:var(--purple);color:#fff}
-.pf-import .btn-primary:hover{background:var(--purple-dk);border-color:var(--purple-dk);color:#fff}
-.pf-import .link-sm{font-size:14.5px;font-weight:700;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:2px}
-.pf-import .link-sm:hover{color:var(--purple);border-bottom-color:var(--purple)}
-.pf-import .portrait{margin:0}
-.pf-import .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:var(--r);border:1px solid var(--line)}
-.pf-import .facts{border-block:1px solid var(--line)}
-.pf-import .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:0 24px}
-.pf-import .facts div{padding:20px 12px;text-align:center;border-inline-start:1px solid var(--line)}
-.pf-import .facts div:first-child{border-inline-start:0}
-.pf-import .facts b{display:block;font-family:var(--f-head);font-weight:900;font-size:19px;color:var(--purple);line-height:1.6}
-.pf-import .facts span{font-size:13.5px;color:var(--muted)}
-.pf-import section{padding:64px 0}
-.pf-import section.divided{border-top:1px solid var(--line)}
-.pf-import h2{font-family:var(--f-head);font-weight:900;font-size:clamp(22px,2.4vw,27px);line-height:1.45;margin:0 0 8px;color:var(--ink)}
-.pf-import .sub{color:var(--muted);font-size:15.5px;margin:0 0 28px;max-width:54em}
-.pf-import .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
-.pf-import .about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
-.pf-import .about p{margin:0 0 16px;max-width:34em}
-.pf-import .about .quote{font-family:var(--f-head);font-weight:700;font-size:18px;line-height:1.7;color:var(--purple);border-inline-start:3px solid var(--gold);padding-inline-start:16px;margin:24px 0 0}
-.pf-import .links-card{padding:20px 22px}
-.pf-import .links-card h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 10px;color:var(--purple)}
-.pf-import .links{display:flex;flex-direction:column}
-.pf-import .links a{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;font-weight:700;font-size:15px;padding:11px 0;border-bottom:1px solid var(--line)}
-.pf-import .links a:last-child{border-bottom:0}
-.pf-import .links a span{color:var(--muted);font-weight:400;font-size:13.5px;direction:ltr}
-.pf-import .links a:hover{color:var(--purple)}
-.pf-import .does{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.pf-import .does .c{padding:18px 16px 20px;display:flex;flex-direction:column}
-.pf-import .does .n{font-family:var(--f-head);font-weight:900;font-size:12.5px;color:var(--gold);letter-spacing:.12em;margin-bottom:10px}
-.pf-import .does h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 8px;color:var(--purple);line-height:1.5}
-.pf-import .does p{margin:0;font-size:15px;line-height:1.8;color:var(--muted)}
-.pf-import .works{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.pf-import .vid{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);transition:border-color .15s ease}
-.pf-import .vid:hover{border-color:var(--purple)}
-.pf-import .vid .th{position:relative;aspect-ratio:16/9;background:#1b1424;overflow:hidden}
-.pf-import .vid .th img{width:100%;height:100%;object-fit:cover}
-.pf-import .vid .play{position:absolute;inset:0;display:grid;place-items:center}
-.pf-import .vid .play i{width:52px;height:52px;border-radius:50%;background:rgba(251,247,238,.95);display:grid;place-items:center}
-.pf-import .vid .play i::before{content:'';display:block;width:0;height:0;border-inline-start:15px solid var(--purple);border-block:9px solid transparent;margin-inline-start:4px}
-.pf-import .vid .txt{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
-.pf-import .tag{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;color:var(--purple);background:#f2ecf7;border-radius:6px;padding:3px 9px;margin-bottom:10px}
-.pf-import .vid .txt h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 6px;line-height:1.55;color:var(--ink)}
-.pf-import .vid .txt p{margin:0;font-size:14px;color:var(--muted)}
-.pf-import .strip{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:20px;padding:18px 22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
-.pf-import .strip p{margin:0;font-size:15.5px}
-.pf-import .strip b{font-family:var(--f-head);color:var(--purple)}
-.pf-import .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.pf-import .reel{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);transition:border-color .15s ease}
-.pf-import .reel:hover{border-color:var(--purple)}
-.pf-import .rth{position:relative;aspect-ratio:9/16;overflow:hidden;background:#1b1424}
-.pf-import .rth img{width:100%;height:100%;object-fit:cover}
-.pf-import .rth .play{position:absolute;inset:0;display:grid;place-items:center}
-.pf-import .rth .play i{width:44px;height:44px;border-radius:50%;background:rgba(251,247,238,.95);display:grid;place-items:center}
-.pf-import .rth .play i::before{content:'';display:block;width:0;height:0;border-inline-start:13px solid var(--purple);border-block:8px solid transparent;margin-inline-start:3px}
-.pf-import .rtxt{padding:11px 13px 13px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
-.pf-import .rtxt .tag{margin:0;font-size:11.5px;align-self:center}
-.pf-import .rgo{font-size:12.5px;font-weight:700;color:var(--gold)}
-.pf-import .proj{display:grid;grid-template-columns:1.02fr 1fr;gap:28px;align-items:center;padding:18px}
-.pf-import .proj-shot{display:block;border-radius:10px;overflow:hidden;background:#12100e;border:1px solid var(--line)}
-.pf-import .proj-shot img{width:100%;height:auto}
-.pf-import .proj-txt h3{font-family:var(--f-head);font-weight:900;font-size:22px;margin:8px 0 10px;color:var(--ink);line-height:1.5}
-.pf-import .proj-txt p{font-size:15.5px;line-height:1.85;color:var(--muted);margin:0 0 10px}
-.pf-import .proj-note{font-weight:700;color:var(--purple) !important;font-size:14.5px !important}
-.pf-import .proj-links{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
-.pf-import .proj-links .btn{width:100%;text-align:center}
-.pf-import .proj-links .btn-primary{grid-column:1/-1}
-.pf-import .toolsline{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:16px 22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin-bottom:18px}
-.pf-import .toolsline p{margin:0;font-size:15px}
-.pf-import .toolsline b{font-family:var(--f-head);color:var(--purple)}
-.pf-import .toolsline span{font-size:13.5px;color:var(--muted)}
-.pf-import .certband{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:22px;align-items:center;padding:18px;margin-bottom:18px;background:#fdf9f0;border:1px solid var(--line-strong);border-radius:var(--r)}
-.pf-import .cband-img{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line-strong);background:#fff}
-.pf-import .cband-img img{width:100%;height:auto}
-.pf-import .certband h3{font-family:var(--f-head);font-weight:900;font-size:19px;margin:0 0 6px;color:var(--ink);line-height:1.5}
-.pf-import .certband p{margin:0;font-size:15px;color:var(--muted);line-height:1.8}
-.pf-import .badge{display:inline-block;background:var(--purple);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:3px 9px;margin-inline-start:8px;vertical-align:3px}
-.pf-import .cband-acts{display:flex;gap:9px;flex-wrap:wrap}
-.pf-import .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pf-import .cert{display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);transition:border-color .15s ease}
-.pf-import .cert:hover{border-color:var(--purple)}
-.pf-import .cert a{text-decoration:none}
-.pf-import .cimg{display:block;background:#f4efe4;aspect-ratio:1521/1075;overflow:hidden;border-bottom:1px solid var(--line)}
-.pf-import .cimg img{width:100%;height:100%;object-fit:cover}
-.pf-import .cert h3{font-family:var(--f-head);font-weight:700;font-size:15.5px;line-height:1.6;margin:13px 15px 4px;color:var(--ink)}
-.pf-import .cmeta{margin:0 15px 14px;font-size:13px;color:var(--muted)}
-.pf-import .cbtn{margin:auto 15px 15px;text-align:center;font-weight:700;font-size:14px;color:var(--purple);border:1px solid var(--line-strong);border-radius:9px;padding:9px 10px;text-decoration:none;background:transparent;transition:border-color .15s ease,background .15s ease}
-.pf-import .cbtn:hover{border-color:var(--purple);background:#f7f2fa}
-.pf-import .contact-acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
-.pf-import .socials{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px}
-.pf-import .socials a{font-size:14.5px;font-weight:700;text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line-strong);padding-bottom:2px}
-.pf-import .socials a:hover{color:var(--purple);border-bottom-color:var(--purple)}
-.pf-import footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13.5px;color:var(--muted)}
-.pf-import footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-.pf-import footer b{font-family:var(--f-head);color:var(--ink)}
+.cert-import .btn:hover{border-color:var(--purple);color:var(--purple)}
+.cert-import .btn-primary{background:var(--purple);border-color:var(--purple);color:#fff}
+.cert-import .btn-primary:hover{background:var(--purple-dk);border-color:var(--purple-dk);color:#fff}
+.cert-import .facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:0 24px}
+.cert-import section.divided{border-top:1px solid var(--line)}
+.cert-import .sub{color:var(--muted);font-size:15.5px;margin:0 0 28px;max-width:54em}
+.cert-import .proj-links .btn{width:100%;text-align:center}
+.cert-import .proj-links .btn-primary{grid-column:1/-1}
+.cert-import .toolsline{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:16px 22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin-bottom:18px}
+.cert-import .toolsline p{margin:0;font-size:15px}
+.cert-import .toolsline b{font-family:var(--f-head);color:var(--purple)}
+.cert-import .toolsline span{font-size:13.5px;color:var(--muted)}
+.cert-import .certband{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:22px;align-items:center;padding:18px;margin-bottom:18px;background:#fdf9f0;border:1px solid var(--line-strong);border-radius:var(--r)}
+.cert-import .cband-img{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line-strong);background:#fff}
+.cert-import .cband-img img{width:100%;height:auto}
+.cert-import .certband h3{font-family:var(--f-head);font-weight:900;font-size:19px;margin:0 0 6px;color:var(--ink);line-height:1.5}
+.cert-import .certband p{margin:0;font-size:15px;color:var(--muted);line-height:1.8}
+.cert-import .badge{display:inline-block;background:var(--purple);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:3px 9px;margin-inline-start:8px;vertical-align:3px}
+.cert-import .cband-acts{display:flex;gap:9px;flex-wrap:wrap}
+.cert-import .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cert-import .cmeta{margin:0 15px 14px;font-size:13px;color:var(--muted)}
+.cert-import .cbtn{margin:auto 15px 15px;text-align:center;font-weight:700;font-size:14px;color:var(--purple);border:1px solid var(--line-strong);border-radius:9px;padding:9px 10px;text-decoration:none;background:transparent;transition:border-color .15s ease,background .15s ease}
+.cert-import .cbtn:hover{border-color:var(--purple);background:#f7f2fa}
+.cert-import footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 @media(max-width:900px){
-.pf-import .does{grid-template-columns:repeat(3,1fr)}
-.pf-import .certs{grid-template-columns:repeat(2,1fr)}
-.pf-import .reels{grid-template-columns:repeat(2,1fr)}
-.pf-import .certband{grid-template-columns:1fr}
-.pf-import .cband-img{max-width:340px}
+.cert-import .certs{grid-template-columns:repeat(2,1fr)}
+.cert-import .certband{grid-template-columns:1fr}
+.cert-import .cband-img{max-width:340px}
 }
 @media(max-width:860px){
-.pf-import .hero{padding:44px 0 36px}
-.pf-import .hero .grid, .pf-import .about, .pf-import .works, .pf-import .proj{grid-template-columns:1fr;gap:28px}
-.pf-import .portrait{max-width:320px}
-.pf-import .facts .wrap{grid-template-columns:repeat(2,1fr)}
-.pf-import .facts div:nth-child(3){border-inline-start:0}
-.pf-import .facts div:nth-child(1), .pf-import .facts div:nth-child(2){border-bottom:1px solid var(--line)}
-.pf-import section{padding:48px 0}
-.pf-import nav.menu a:not(.cta){display:none}
-.pf-import .proj{padding:14px}
+.cert-import .facts .wrap{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:560px){
-.pf-import .brand small{display:none}
-.pf-import .brand{font-size:18px}
-.pf-import .does{grid-template-columns:1fr}
-.pf-import .certs{grid-template-columns:1fr}
-.pf-import .reels{grid-template-columns:1fr 1fr;gap:12px}
-.pf-import .rtxt{padding:10px 8px 12px}
-.pf-import .rtxt .tag{font-size:10.5px;padding:2px 7px}
-.pf-import .rgo{font-size:11.5px}
-.pf-import .proj-links{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.pf-import .proj-links .btn{width:100%;text-align:center}
-.pf-import .proj-links .btn-primary{grid-column:1/-1}
-.pf-import .contact-acts .btn, .pf-import .acts .btn{flex:1 1 auto;text-align:center}
+.cert-import .certs{grid-template-columns:1fr}
+.cert-import .proj-links .btn{width:100%;text-align:center}
+.cert-import .proj-links .btn-primary{grid-column:1/-1}
+.cert-import .contact-acts .btn, .cert-import .acts .btn{flex:1 1 auto;text-align:center}
 }
-.pf-import .hdr-r{display:flex;align-items:center;gap:10px;min-width:0}
-.pf-import .lang{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:999px;overflow:hidden;flex:none;background:var(--paper)}
-.pf-import .lang a{font-size:12.5px;font-weight:700;padding:5px 11px;color:var(--muted);text-decoration:none;line-height:1.35}
-.pf-import .lang a.on{background:var(--purple);color:#fff}
-.pf-import .lang a:hover{color:var(--ink)}
-.pf-import .lang a.on:hover{color:#fff}
+.cert-import .oneline .wrap{padding:13px 24px}
+@media(max-width:860px){
+.cert-import .oneline .wrap{padding:12px 18px}
+}
+.cert-import #what .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px 60px;align-items:start}
+.cert-import #what .sub{grid-column:1;grid-row:2;margin:0;max-width:30ch}
+@media(max-width:860px){
+.cert-import #what .wrap{grid-template-columns:1fr;gap:8px}
+.cert-import #what .sub{grid-column:1;grid-row:auto}
+}
+.cert-import .certs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.cert-import .crow{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.cert-import .cthumb{display:block;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;background:#fff}
+.cert-import .cthumb img{width:100%;height:auto;display:block}
+.cert-import .crow h3{font-family:var(--f-head);font-weight:700;font-size:16px;line-height:1.55;margin:0 0 3px;color:var(--ink)}
+.cert-import .crow .cmeta{margin:0;font-size:13px;color:var(--muted)}
+.cert-import .crow .cbtn{margin:0;white-space:nowrap;padding:9px 16px}
 @media(max-width:560px){
-.pf-import .lang a{padding:5px 9px;font-size:12px}
-.pf-import .hdr-r{gap:7px}
+.cert-import .crow{grid-template-columns:74px minmax(0,1fr);gap:14px;padding:12px 0}
+.cert-import .crow .cbtn{grid-column:1 / -1;text-align:center;padding:9px 10px}
+.cert-import .crow h3{font-size:15px}
 }
-.pf-import .oneline{border-block:1px solid var(--line)}
-.pf-import .oneline .wrap{padding:13px 24px}
-.pf-import .oneline p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
-.pf-import h1{font-size:clamp(25px,3.2vw,38px);line-height:1.5;margin:0 0 18px}
-.pf-import h1 .nm{display:block;font-family:var(--f-body);font-weight:700;font-size:15px;letter-spacing:.02em;color:var(--muted);margin-bottom:10px}
-.pf-import h1 .ln{display:block}
-.pf-import .lead{max-width:29em}
-.pf-import .talk{max-width:60ch;margin-top:6px}
-.pf-import .talk p{margin:0;padding:15px 0;border-top:1px solid var(--line);font-size:18px;line-height:1.75;color:var(--ink)}
-.pf-import .talk p:last-child{border-bottom:1px solid var(--line)}
-.pf-import .about .quote{font-size:23px;line-height:1.6;border-inline-start:4px solid var(--gold);padding-inline-start:22px;margin:34px 0 0;max-width:34ch}
-.pf-import .alt{background:var(--paper);border-block:1px solid var(--line)}
-@media(max-width:860px){
-.pf-import h1{font-size:clamp(24px,6.6vw,30px);line-height:1.55}
-.pf-import .talk p{font-size:16.5px;padding:13px 0}
-.pf-import .about .quote{font-size:19px}
-.pf-import .oneline .wrap{padding:12px 18px}
-}
-.pf-import #what .wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px 60px;align-items:start}
-.pf-import #what h2{grid-column:1;grid-row:1}
-.pf-import #what .sub{grid-column:1;grid-row:2;margin:0;max-width:30ch}
-.pf-import #what .talk{grid-column:2;grid-row:1 / span 2;margin-top:0}
-@media(max-width:860px){
-.pf-import #what .wrap{grid-template-columns:1fr;gap:8px}
-.pf-import #what h2, .pf-import #what .sub, .pf-import #what .talk{grid-column:1;grid-row:auto}
-.pf-import #what .talk{margin-top:12px}
-}
-.pf-import .certs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.pf-import .crow{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:20px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
-.pf-import .cthumb{display:block;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;background:#fff}
-.pf-import .cthumb img{width:100%;height:auto;display:block}
-.pf-import .crow h3{font-family:var(--f-head);font-weight:700;font-size:16px;line-height:1.55;margin:0 0 3px;color:var(--ink)}
-.pf-import .crow .cmeta{margin:0;font-size:13px;color:var(--muted)}
-.pf-import .crow .cbtn{margin:0;white-space:nowrap;padding:9px 16px}
-html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
-html.js .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
-html.js .reveal{opacity:1;transform:none;transition:none}
-}
-@media(max-width:560px){
-.pf-import .crow{grid-template-columns:74px minmax(0,1fr);gap:14px;padding:12px 0}
-.pf-import .crow .cbtn{grid-column:1 / -1;text-align:center;padding:9px 10px}
-.pf-import .crow h3{font-size:15px}
-}
-.pf-import #stories .stories-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:52px;align-items:start}
-.pf-import .story{border-top:1px solid var(--line);padding:16px 0}
-.pf-import .story:last-child{border-bottom:1px solid var(--line)}
-.pf-import .story .lbl{display:block;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-bottom:7px}
-.pf-import .story p{margin:0;font-size:17px;line-height:1.85;color:var(--ink);max-width:56ch}
-.pf-import .story-note{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.pf-import .story-note p{font-size:14.5px;line-height:1.8;color:var(--muted);margin:0 0 14px}
-.pf-import .gal-lbl{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--gold);margin:30px 0 12px}
-.pf-import .gal{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
-.pf-import .gal a{display:block;aspect-ratio:1;border-radius:6px;overflow:hidden;background:#f1e9da}
-.pf-import .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.pf-import .gal a:hover img{transform:scale(1.05)}
-@media(max-width:860px){
-.pf-import #stories .stories-grid{grid-template-columns:1fr;gap:26px}
-.pf-import .gal{grid-template-columns:repeat(4,1fr);gap:6px}
-.pf-import .story p{font-size:16px}
-}
-.pf-import .portrait{transition:transform .25s ease}
-@media(prefers-reduced-motion:no-preference){
-.pf-import .portrait{opacity:0;animation:pfIn .8s ease .05s forwards}
-@keyframes pfIn{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
-}
-.pf-import .btn, .pf-import .cbtn, .pf-import .link-sm, .pf-import .lang a, .pf-import nav.menu a{transition:background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
-.pf-import .btn:active, .pf-import .cbtn:active{transform:translateY(1px)}
-.pf-import .btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
-.pf-import a:focus-visible, .pf-import button:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
-.pf-import .note-char{display:block;width:100%;max-width:168px;height:auto;margin:0 auto 16px;border-radius:12px}
-.top nav a.storylink{color:var(--purple)}
+.cert-import .btn, .cert-import .cbtn{transition:background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
+.cert-import .btn:active, .cert-import .cbtn:active{transform:translateY(1px)}
+.cert-import .btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
+
+/* skills (added; same palette as the page) */
+#skills{padding:10px 0 44px}
+#skills h2{font-family:var(--f-head);font-weight:900;font-size:clamp(26px,3.4vw,36px);color:var(--purple);margin:0 0 8px}
+#skills .sub{color:var(--ink2);margin:0 0 24px;font-size:16px}
+.skillgroups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.skgroup{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:18px 18px 20px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
+.skgroup h3{font-family:var(--f-body);font-weight:700;font-size:15px;color:var(--gold);letter-spacing:.06em;margin:0 0 14px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.chips li{font-size:14.5px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.07);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;line-height:1.2}
+@media (max-width:720px){.skillgroups{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -411,11 +242,9 @@ html.js .reveal{opacity:1;transform:none;transition:none}
     <a class="brand" href="index.html">Thomas <small>Hossam Thomas</small></a>
     <nav>
       <a href="#work">Work</a>
-      <a href="#reels">Reels</a>
-      <a href="#projects">Projects</a>
-      <a href="#stories">Stories</a>
+      <a href="#skills">Skills</a>
       <a href="#cert">Certificates</a>
-      <a href="index.html" class="storylink">My story</a>
+      <a href="index.html">My story</a>
       <a class="cta" href="contact.html">Contact</a>
     </nav>
   </div>
@@ -516,69 +345,45 @@ html.js .reveal{opacity:1;transform:none;transition:none}
   </div>
 </section>
 
-<div class="pf-import">
-<section id="reels" class="divided">
+<section id="skills">
   <div class="wrap">
-    <h2>Reels</h2>
-    <p class="sub">The last four reels on Instagram — presented by me.</p>
-    <div class="reels">
-      <a class="reel" href="https://www.instagram.com/reel/DWEgabzDBXb/" target="_blank" rel="noopener">
-        <div class="rth"><img src="assets/pf/reel-1.webp" width="480" height="852" alt="Instagram reel 1 by Hossam Thomas" loading="lazy"><div class="play"><i></i></div></div>
-        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch on Instagram</span></div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DWB5iDPDNDN/" target="_blank" rel="noopener">
-        <div class="rth"><img src="assets/pf/reel-2.webp" width="480" height="852" alt="Instagram reel 2 by Hossam Thomas" loading="lazy"><div class="play"><i></i></div></div>
-        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch on Instagram</span></div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DV-z5wHOkT_/" target="_blank" rel="noopener">
-        <div class="rth"><img src="assets/pf/reel-3.webp" width="480" height="852" alt="Instagram reel 3 by Hossam Thomas" loading="lazy"><div class="play"><i></i></div></div>
-        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch on Instagram</span></div>
-      </a>
-      <a class="reel" href="https://www.instagram.com/reel/DV5qcTHsOAv/" target="_blank" rel="noopener">
-        <div class="rth"><img src="assets/pf/reel-4.webp" width="480" height="852" alt="Instagram reel 4 by Hossam Thomas" loading="lazy"><div class="play"><i></i></div></div>
-        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch on Instagram</span></div>
-      </a>
-    </div>
-    <div class="strip">
-      <p>More reels on <b>Instagram</b> — <span style="direction:ltr;display:inline-block">@hosamthomas</span></p>
-      <a class="btn" href="https://www.instagram.com/hosamthomas/" target="_blank" rel="noopener">Instagram</a>
-    </div>
-  </div>
-</section>
-<section id="projects" class="divided">
-  <div class="wrap">
-    <h2>Projects</h2>
-    <p class="sub">Things I build myself, from the first idea to launch.</p>
-    <div class="card proj">
-      <a class="proj-shot" href="https://hossam-booking.surge.sh/" target="_blank" rel="noopener">
-        <img src="assets/pf/booking-hero.webp" width="1200" height="698" alt="Barbershop booking site built by Hossam Thomas" loading="lazy">
-      </a>
-      <div class="proj-txt">
-        <span class="tag">Project · Website</span>
-        <h3>A booking site for barbershops</h3>
-        <p>An Arabic booking and sales page for barbershops: the customer opens the link on their phone, picks the service, the barber and the time, and gets a queue number, with no account, no sign-up and no app to install. The barber sees the day’s bookings, the money taken, reports and expenses on his own phone, and gets a notification for every booking or cancellation.</p>
-        <p class="proj-note">Two live demo sites — you can book on either from your phone.</p>
-        <div class="proj-links">
-          <a class="btn btn-primary" href="https://hossam-booking.surge.sh/" target="_blank" rel="noopener">Project page</a>
-          <a class="btn" href="https://thomas-barber.pages.dev" target="_blank" rel="noopener">Thomas site</a>
-          <a class="btn" href="https://shlpy.pages.dev" target="_blank" rel="noopener">Shalaby site</a>
-        </div>
+    <h2><span class="u">Skills</span></h2>
+    <p class="sub">What I actually do — and the programs I use.</p>
+    <div class="skillgroups">
+      <div class="skgroup">
+        <h3>Skills</h3>
+        <ul class="chips">
+            <li>On-camera presenting</li>
+            <li>Script writing</li>
+            <li>Arabic copywriting</li>
+            <li>Portrait retouch</li>
+            <li>Graphic design</li>
+        </ul>
+      </div>
+      <div class="skgroup">
+        <h3>Programs and tools</h3>
+        <ul class="chips">
+            <li>Photoshop</li>
+            <li>Illustrator</li>
+            <li>Premiere</li>
+            <li>CapCut</li>
+            <li>ChatGPT</li>
+            <li>Gemini</li>
+            <li>Flow</li>
+            <li>Claude</li>
+            <li>Instinct</li>
+            <li>Prompt writing</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
-</div>
 
-<div class="pf-import">
+<div class="cert-import">
 <section id="cert" class="divided">
   <div class="wrap">
     <h2>Certificates</h2>
     <p class="sub">Ten certificates, each with its own image. Open one to see the original PDF.</p>
-
-    <div class="toolsline">
-      <p><b>Tools:</b> ChatGPT · Gemini · Flow · Claude · Instinct · prompt writing</p>
-      <span>Used on real work: the booking site and this portfolio were built with them.</span>
-    </div>
 
     <div class="certband">
       <a class="cband-img" href="assets/certs/forward.pdf" target="_blank" rel="noopener">
@@ -692,90 +497,6 @@ html.js .reveal{opacity:1;transform:none;transition:none}
     </div>
   </div>
 </section>
-
-<div class="pf-import">
-<section id="stories" class="divided">
-  <div class="wrap">
-    <h2>Stories</h2>
-    <p class="sub">Not a CV — things that actually happened, and that explain how I work.</p>
-    <div class="stories-grid">
-      <div class="stories">
-        <div class="story"><span class="lbl">The name</span><p>I was working in photography at a company, and under the office there was a restaurant called Thomas. One day a client misunderstood and thought my name was Thomas, and the name stuck. I am Hossam, but most people know me as Thomas.</p></div>
-        <div class="story"><span class="lbl">Six years of shooting</span><p>I worked in photography for about six years, collecting cameras, lenses and gear one after another. Then one incident took all of it, and the months that followed were hard; I stopped posting photos for a while.</p></div>
-        <div class="story"><span class="lbl">Seven trades</span><p>I have worked a lot of jobs: aluminium, glass, tissue, biscuit and chocolate packaging factories, hands-on work in workshops, sales, and then the camera and the computer. That is what taught me to finish a job whatever it takes.</p></div>
-      </div>
-      <aside class="story-note">
-        <img class="note-char" src="assets/u/char-thomas.webp" width="420" height="560" alt="The Thomas character illustration" loading="lazy">
-        <p>The full story — the name, the gear that was lost, and the work it taught me — lives on my story page.</p>
-        <a class="btn" href="index.html">Read the full story</a>
-      </aside>
-    </div>
-    <p class="gal-lbl">Album · 43 photos</p>
-    <div class="gal">
-      <a href="assets/u/as_u2cots-hosamthomas-post-DKmyIgHoQv3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/01.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 1" loading="lazy"></a>
-      <a href="assets/u/as_pd55uu-image-048256b6.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/02.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 2" loading="lazy"></a>
-      <a href="assets/u/as_fq61t9-image-0815e10b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/03.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 3" loading="lazy"></a>
-      <a href="assets/u/as_xvvpfk-image-0dc6c9d2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/04.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 4" loading="lazy"></a>
-      <a href="assets/u/as_3nxmfr-image-0e5e1ac2.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/05.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 5" loading="lazy"></a>
-      <a href="assets/u/as_ng03v0-image-1538757b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/06.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 6" loading="lazy"></a>
-      <a href="assets/u/as_j519zf-image-159cf718.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/07.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 7" loading="lazy"></a>
-      <a href="assets/u/as_chykf9-image-15d60576.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/08.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 8" loading="lazy"></a>
-      <a href="assets/u/as_4x9n83-image-250eb938.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/09.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 9" loading="lazy"></a>
-      <a href="assets/u/as_xwyii2-image-27c473b5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/10.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 10" loading="lazy"></a>
-      <a href="assets/u/as_1477f1-image-2ca043d0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/11.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 11" loading="lazy"></a>
-      <a href="assets/u/as_nnllci-image-2eaf5cb0.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/12.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 12" loading="lazy"></a>
-      <a href="assets/u/as_lzi0ml-image-3df060ee.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/13.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 13" loading="lazy"></a>
-      <a href="assets/u/as_0njwox-image-3ee2905e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/14.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 14" loading="lazy"></a>
-      <a href="assets/u/as_mydzg0-image-4535ad62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/15.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 15" loading="lazy"></a>
-      <a href="assets/u/as_0g62j8-image-4bb49543.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/16.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 16" loading="lazy"></a>
-      <a href="assets/u/as_smr5nk-image-50f7aa53.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/17.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 17" loading="lazy"></a>
-      <a href="assets/u/as_r76bgf-image-559fbc43.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/18.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 18" loading="lazy"></a>
-      <a href="assets/u/as_ay8899-image-55d18c41.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/19.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 19" loading="lazy"></a>
-      <a href="assets/u/as_z5ncdi-image-5cb21368.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/20.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 20" loading="lazy"></a>
-      <a href="assets/u/as_rmdxzg-image-6bb09c26.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/21.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 21" loading="lazy"></a>
-      <a href="assets/u/as_wevmh1-image-73a5468c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/22.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 22" loading="lazy"></a>
-      <a href="assets/u/as_su7f97-image-7b8a1c72.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/23.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 23" loading="lazy"></a>
-      <a href="assets/u/as_42zk88-image-8af425d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/24.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 24" loading="lazy"></a>
-      <a href="assets/u/as_poau9d-image-8d48d0ce.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/25.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 25" loading="lazy"></a>
-      <a href="assets/u/as_02xmnp-image-97cf53ec.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/26.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 26" loading="lazy"></a>
-      <a href="assets/u/as_q61dqc-image-99871630.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/27.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 27" loading="lazy"></a>
-      <a href="assets/u/as_uo4k3c-image-a12e13a3.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/28.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 28" loading="lazy"></a>
-      <a href="assets/u/as_3l07jf-image-a3defa62.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/29.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 29" loading="lazy"></a>
-      <a href="assets/u/as_4biokq-image-b19f1e77.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/30.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 30" loading="lazy"></a>
-      <a href="assets/u/as_got2di-image-b2ececf5.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/31.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 31" loading="lazy"></a>
-      <a href="assets/u/as_gnkbu6-image-b6e080bc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/32.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 32" loading="lazy"></a>
-      <a href="assets/u/as_s47wey-image-b76c54d1.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/33.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 33" loading="lazy"></a>
-      <a href="assets/u/as_4fuewq-image-c079dc12.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/34.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 34" loading="lazy"></a>
-      <a href="assets/u/as_rhf9ux-image-c09afced.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/35.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 35" loading="lazy"></a>
-      <a href="assets/u/as_anmvqy-image-c20f1fcc.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/36.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 36" loading="lazy"></a>
-      <a href="assets/u/as_t8xw4x-image-cd21d263.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/37.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 37" loading="lazy"></a>
-      <a href="assets/u/as_dazens-image-ce953837.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/38.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 38" loading="lazy"></a>
-      <a href="assets/u/as_lyuu8p-image-cf0bc605.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/39.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 39" loading="lazy"></a>
-      <a href="assets/u/as_e1eege-image-e5f28c3c.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/40.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 40" loading="lazy"></a>
-      <a href="assets/u/as_j4qk46-image-f363d36e.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/41.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 41" loading="lazy"></a>
-      <a href="assets/u/as_3p2kik-image-f673d8fa.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/42.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 42" loading="lazy"></a>
-      <a href="assets/u/as_72ovh2-image-f9e7cf8b.jpg" target="_blank" rel="noopener"><img src="assets/u/thumbs/43.webp" width="220" height="220" alt="Photo from the archive of Hossam Thomas 43" loading="lazy"></a>
-    </div>
-  </div>
-</section>
-<section id="contact" class="divided">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p class="sub">Open to work and internships in Cairo — send me the project details and I will reply.</p>
-    <div class="contact-acts">
-      <a class="btn btn-primary" href="contact.html">Contact</a>
-      <a class="btn" href="mailto:hosamthomas5@gmail.com">hosamthomas5@gmail.com</a>
-      <a class="btn" href="downloads/portfolio-en.pdf" download>Download portfolio PDF</a>
-    </div>
-    <div class="socials">
-      <a href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.tiktok.com/@hossam_thomas" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.instagram.com/hosamthomas/" target="_blank" rel="noopener">Instagram</a>
-      <a href="index.html">My story</a>
-    </div>
-  </div>
-</section>
-</div>
 
 <footer>
   <div class="wrap">
