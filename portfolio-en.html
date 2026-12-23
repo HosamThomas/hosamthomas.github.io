@@ -295,7 +295,10 @@ footer .wrap{padding-inline:20px}
 .contact-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 
 /* ===== projects (two cards, same card language as the video cards) ===== */
-.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.projs{display:grid;grid-template-columns:1fr;gap:20px}
+.projs.one{max-width:760px}
+.projs.one .proj .txt{padding:24px 26px 26px}
+.proj .txt p:last-child{margin-bottom:0}
 .proj{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
   box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s, box-shadow .18s}
 .proj:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,26,46,.14)}
@@ -548,26 +551,15 @@ footer .wrap{padding-inline:20px}
 <section id="projects">
   <div class="wrap">
     <h2><span class="u">Projects</span></h2>
-    <p class="sub">Two things I built myself, both live.</p>
-    <div class="projs">
+    <p class="sub">Things I build myself, start to finish.</p>
+    <div class="projs one">
 
       <article class="proj">
-        <a class="th" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-thomas.jpg" alt="THOMAS site homepage" loading="lazy"></a>
         <div class="txt">
-          <span class="tag">Booking site · barbershop</span>
-          <h3>THOMAS — online booking</h3>
-          <p>Ten services with prices, a team of six barbers, open slots the customer picks from, and discounts worked out on the booked slot itself.</p>
-          <a class="btn" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener">Open the site</a>
-        </div>
-      </article>
-
-      <article class="proj">
-        <a class="th" href="https://shlpy.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-shlpy.jpg" alt="Shlpy site homepage" loading="lazy"></a>
-        <div class="txt">
-          <span class="tag">Booking site · barbershop</span>
-          <h3>Shlpy — online booking</h3>
-          <p>The same build for a barbershop in Zagazig: services and prices, a team of five barbers, online booking, and discounts on appointments.</p>
-          <a class="btn" href="https://shlpy.pages.dev/" target="_blank" rel="noopener">Open the site</a>
+          <span class="tag">Personal project</span>
+          <h3>An online booking site for barbershops</h3>
+          <p>The idea is that booking happens on the phone: the customer sees the services and the barbers available, picks a time, and follows their booking — no phone call, no waiting.</p>
+          <p>I built it myself, from the first idea to the last line of it.</p>
         </div>
       </article>
 

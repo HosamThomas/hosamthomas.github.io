@@ -295,7 +295,10 @@ footer .wrap{padding-inline:20px}
 .contact-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 
 /* ===== projects (two cards, same card language as the video cards) ===== */
-.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.projs{display:grid;grid-template-columns:1fr;gap:20px}
+.projs.one{max-width:760px}
+.projs.one .proj .txt{padding:24px 26px 26px}
+.proj .txt p:last-child{margin-bottom:0}
 .proj{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
   box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s, box-shadow .18s}
 .proj:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,26,46,.14)}
@@ -548,26 +551,15 @@ footer .wrap{padding-inline:20px}
 <section id="projects">
   <div class="wrap">
     <h2><span class="u">مشاريع</span></h2>
-    <p class="sub">حاجتين أنا عملتهم ونازلين على النت.</p>
-    <div class="projs">
+    <p class="sub">حاجات بعملها بنفسي من أول الفكرة للتنفيذ.</p>
+    <div class="projs one">
 
       <article class="proj">
-        <a class="th" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-thomas.jpg" alt="الصفحة الرئيسية لموقع THOMAS" loading="lazy"></a>
         <div class="txt">
-          <span class="tag">موقع حجز · صالون حلاقة</span>
-          <h3>THOMAS — حجز ميعاد أونلاين</h3>
-          <p>١٠ خدمات بأسعارها، فريق من ٦ حلاقين، المواعيد المتاحة قدام العميل، وعروض خصم بتتحسب على ميعاد الحجز نفسه.</p>
-          <a class="btn" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener">افتح الموقع</a>
-        </div>
-      </article>
-
-      <article class="proj">
-        <a class="th" href="https://shlpy.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-shlpy.jpg" alt="الصفحة الرئيسية لموقع شلبي" loading="lazy"></a>
-        <div class="txt">
-          <span class="tag">موقع حجز · صالون حلاقة</span>
-          <h3>شلبي — حجز ميعاد أونلاين</h3>
-          <p>نفس الفكرة لصالون شلبي في الزقازيق: الخدمات والأسعار، فريق من ٥ حلاقين، الحجز أونلاين، والخصومات على المواعيد.</p>
-          <a class="btn" href="https://shlpy.pages.dev/" target="_blank" rel="noopener">افتح الموقع</a>
+          <span class="tag">مشروع شخصي</span>
+          <h3>موقع حجز أونلاين للحلاقين</h3>
+          <p>الفكرة إن الحجز يبقى من الموبايل: العميل يشوف الخدمات والحلاقين المتاحين، يختار ميعاده، ويتابع حجزه — من غير مكالمة ولا انتظار.</p>
+          <p>عملته بنفسي، من أول ما كانت فكرة لحد آخر سطر فيه.</p>
         </div>
       </article>
 
