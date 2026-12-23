@@ -226,15 +226,30 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 .cert-import .btn:active, .cert-import .cbtn:active{transform:translateY(1px)}
 .cert-import .btn-primary:hover{box-shadow:0 6px 18px rgba(91,42,134,.18)}
 
-/* skills (added; same palette as the page) */
+/* ===== skills: grouped cards, full width ===== */
 #skills{padding:10px 0 44px}
 #skills h2{font-family:var(--f-head);font-weight:900;font-size:clamp(26px,3.4vw,36px);color:var(--purple);margin:0 0 8px}
-#skills .sub{color:var(--ink2);margin:0 0 24px;font-size:16px}
-.skillgroups{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.skgroup{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:18px 18px 20px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
-.skgroup h3{font-family:var(--f-body);font-weight:700;font-size:15px;color:var(--gold);letter-spacing:.06em;margin:0 0 14px}
+#skills .sub{color:var(--ink2);margin:0 0 26px;font-size:16px;max-width:54em}
+.skcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+.skcard{display:flex;flex-direction:column;gap:13px;min-width:0;background:var(--card);border:1.5px solid var(--line);
+  border-radius:16px;padding:20px 22px 22px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
+.skhead{display:flex;align-items:baseline;gap:10px;margin:0}
+.sknum{flex:0 0 auto;font-family:var(--f-head);font-weight:900;font-size:13px;letter-spacing:.1em;color:var(--gold)}
+.skcard h3{font-family:var(--f-head);font-weight:900;font-size:20px;line-height:1.45;color:var(--purple);margin:0}
+.skdesc{margin:0;font-size:14.5px;line-height:1.75;color:var(--ink2)}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
-.chips li{font-size:14.5px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.07);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;line-height:1.2}
+.chips li{font-size:15px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.08);border:1.5px solid rgba(91,42,134,.2);
+  border-radius:999px;padding:8px 15px;line-height:1.25}
+.skcard.soft{background:#f7f0fc;border-color:rgba(91,42,134,.34);box-shadow:0 6px 0 rgba(91,42,134,.1)}
+.skcard.soft .chips li{background:#fff;border-color:rgba(91,42,134,.24)}
+.skcard.tools{grid-column:1 / -1}
+.skcard.tools .chips li{background:#fff;letter-spacing:.01em}
+@media(max-width:760px){
+  .skcards{grid-template-columns:1fr;gap:14px}
+  .skcard{padding:18px 18px 20px}
+  .skcard h3{font-size:18px}
+  .chips li{font-size:14px;padding:7px 13px}
+}
 
 
 /* keep the side padding on mobile (the hero rule was resetting it) */
@@ -276,22 +291,6 @@ footer .wrap{padding-inline:20px}
 .storychip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 
-/* ===== skills as side boxes ===== */
-.skills-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:34px;align-items:start}
-.skills-rail{position:sticky;top:78px;display:grid;gap:14px}
-.skbox{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
-.skbox h3{font-family:var(--f-body);font-weight:700;font-size:12.5px;letter-spacing:.09em;color:var(--gold);margin:0 0 10px}
-.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.skgrid li{font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ink);background:rgba(91,42,134,.06);
-  border:1.5px solid var(--line);border-radius:9px;padding:8px 7px;text-align:center}
-.skbox:nth-child(2) .skgrid li{background:rgba(217,165,32,.1)}
-.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0}
-@media(max-width:860px){
-  .skills-layout{grid-template-columns:1fr;gap:20px}
-  .skills-main{order:1}
-  .skills-rail{order:2;position:static}
-  .skgrid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
-}
 
 /* ===== find me here (logos) ===== */
 .findme h3{margin-bottom:14px}
@@ -308,7 +307,7 @@ footer .wrap{padding-inline:20px}
 .social .hd{margin-inline-start:auto;font-size:12.5px;color:var(--ink2);direction:ltr;font-weight:400}
 @media(prefers-reduced-motion:no-preference){
   .storychip{animation-play-state:running}
-  .does .c,.vid,.skbox,.social li{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+  .does .c,.vid,.skcard,.social li{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
   .does .c:nth-child(2){animation-delay:.05s}
   .does .c:nth-child(3){animation-delay:.1s}
   .does .c:nth-child(4){animation-delay:.15s}
@@ -453,46 +452,73 @@ footer .wrap{padding-inline:20px}
 
 <section id="skills">
   <div class="wrap">
-    <div class="skills-layout">
-      <aside class="skills-rail" aria-label="Skill boxes">
-        <div class="skbox">
-          <h3>Skills</h3>
-          <ul class="skgrid">
-            <li>On-camera presenting</li>
-            <li>Script writing</li>
-            <li>Arabic copywriting</li>
-            <li>Shooting</li>
-            <li>Lighting</li>
-            <li>Framing</li>
-            <li>Editing</li>
-            <li>Pacing</li>
-            <li>Sound</li>
-            <li>Graphics</li>
-            <li>Retouching</li>
-            <li>Social design</li>
-            <li>Prompt writing</li>
-          </ul>
-        </div>
-        <div class="skbox">
-          <h3>Programs and tools</h3>
-          <ul class="skgrid">
-            <li>Photoshop</li>
-            <li>Illustrator</li>
-            <li>Premiere</li>
-            <li>CapCut</li>
-            <li>ChatGPT</li>
-            <li>Gemini</li>
-            <li>Flow</li>
-            <li>Claude</li>
-            <li>Instinct</li>
-          </ul>
-        </div>
-      </aside>
-      <div class="skills-main">
-        <h2><span class="u">Skills</span></h2>
-        <p class="sub">Boxes on the side: what I actually do, and the programs I use.</p>
-        <p class="skills-note">The work runs in one line: idea, script, camera and lighting, editing and sound, then graphics and retouch. The boxes on the side are the tools behind each step.</p>
-      </div>
+    <h2><span class="u">Skills</span></h2>
+    <p class="sub">Everything I do, grouped: content and video, soft skills, writing, design, and the programs I work in.</p>
+    <div class="skcards">
+
+      <article class="skcard">
+        <div class="skhead"><span class="sknum">01</span><h3>Content and video</h3></div>
+        <p class="skdesc">From idea and script to camera, lighting and the finished cut.</p>
+        <ul class="chips">
+          <li>Video shooting</li>
+          <li>Lighting</li>
+          <li>Framing and composition</li>
+          <li>Video editing</li>
+          <li>Audio processing</li>
+          <li>On-camera presenting</li>
+          <li>UGC and product-ad content</li>
+        </ul>
+      </article>
+
+      <article class="skcard soft">
+        <div class="skhead"><span class="sknum">02</span><h3>Soft skills</h3></div>
+        <p class="skdesc">Learned face to face with people in a cafeteria and a supermarket, in workshops and factories, and practised every day.</p>
+        <ul class="chips">
+          <li>Communication</li>
+          <li>Listening</li>
+          <li>Persuasion</li>
+          <li>Time management</li>
+          <li>Problem solving</li>
+          <li>Working under pressure</li>
+          <li>Fast learning</li>
+        </ul>
+      </article>
+
+      <article class="skcard">
+        <div class="skhead"><span class="sknum">03</span><h3>Writing</h3></div>
+        <p class="skdesc">Scripts and Arabic copy that land without the waffle.</p>
+        <ul class="chips">
+          <li>Script writing</li>
+          <li>Arabic copywriting</li>
+          <li>Prompt writing</li>
+        </ul>
+      </article>
+
+      <article class="skcard">
+        <div class="skhead"><span class="sknum">04</span><h3>Design</h3></div>
+        <p class="skdesc">Social graphics and portrait retouching.</p>
+        <ul class="chips">
+          <li>Graphic design</li>
+          <li>Social media design</li>
+          <li>Portrait retouching (Photoshop)</li>
+        </ul>
+      </article>
+
+      <article class="skcard tools">
+        <div class="skhead"><span class="sknum">05</span><h3>Programs and tools</h3></div>
+        <p class="skdesc">What I work in every day.</p>
+        <ul class="chips">
+          <li>Photoshop</li>
+          <li>Illustrator</li>
+          <li>Premiere</li>
+          <li>CapCut</li>
+          <li>ChatGPT</li>
+          <li>Gemini</li>
+          <li>Flow</li>
+          <li>Claude</li>
+        </ul>
+      </article>
+
     </div>
   </div>
 </section>
