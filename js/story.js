@@ -373,6 +373,8 @@
     var bubble = document.getElementById('w-bubble');
     if (!bubble) return;
     var acts = document.getElementById('w-actions');
+    /* show the two buttons right away so a visitor never sees an empty faded row */
+    if (acts) acts.classList.add('on');
     var scene = bubble.closest('.scene');
     var av = scene.querySelector('.avatar');
     var first = bubble.getAttribute('data-first');
