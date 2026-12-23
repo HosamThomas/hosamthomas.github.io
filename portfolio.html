@@ -234,23 +234,34 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
 .chips li{font-size:14.5px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.07);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;line-height:1.2}
 
+
+/* keep the side padding on mobile (the hero rule was resetting it) */
+.hero{padding-inline:20px}
+.top .wrap{padding-inline:20px}
+footer .wrap{padding-inline:20px}
+@media(max-width:860px){
+  .hero{padding-inline:16px}
+  .top .wrap{padding-inline:16px}
+  footer .wrap{padding-inline:16px}
+}
+
 /* ===== shared site bar (same component on index / portfolio / portfolio-en) ===== */
-.sitebar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.sitebar a{font-family:var(--f-body);font-weight:700;font-size:14.5px;line-height:1.3;text-decoration:none;
+.sitebar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;min-width:0;flex:1 1 auto}
+.top .sitebar a{font-family:var(--f-body);font-weight:700;font-size:14.5px;line-height:1.3;text-decoration:none;
   padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);
   transition:transform .15s,border-color .15s,color .15s,background .15s}
-.sitebar a:hover{transform:translateY(-2px);border-color:var(--purple);color:var(--purple)}
-.sitebar a[aria-current="page"]{background:var(--purple);border-color:var(--purple);color:#fff}
-.sitebar a[aria-current="page"]:hover{color:#fff}
-.sitebar a.ghost{border-color:var(--purple);color:var(--purple);background:#fff}
-.sitebar a.ghost:hover{background:rgba(91,42,134,.08);color:var(--purple)}
-.sitebar a.cta{background:var(--gold);border-color:var(--gold);color:#2a1f0a}
-.sitebar a.cta:hover{background:#c8961c;border-color:#c8961c;color:#2a1f0a}
+.top .sitebar a:hover{transform:translateY(-2px);border-color:var(--purple);color:var(--purple)}
+.top .sitebar a[aria-current="page"]{background:var(--purple);border-color:var(--purple);color:#fff}
+.top .top .sitebar a[aria-current="page"]:hover{color:#fff}
+.top .sitebar a.ghost{border-color:var(--purple);color:var(--purple);background:#fff}
+.top .sitebar a.ghost:hover{background:rgba(91,42,134,.08);color:var(--purple)}
+.top .sitebar a.cta{background:var(--gold);border-color:var(--gold);color:#2a1f0a}
+.top .sitebar a.cta:hover{background:#c8961c;border-color:#c8961c;color:#2a1f0a}
 .top .wrap{flex-wrap:wrap;row-gap:6px;height:auto;min-height:62px;padding-block:8px}
 .brand{white-space:nowrap}
 @media(max-width:860px){
   .sitebar{justify-content:flex-start;gap:5px;flex-wrap:wrap}
-  .sitebar a{font-size:12px;padding:5px 9px;white-space:nowrap}
+  .top .sitebar a{font-size:12px;padding:5px 9px;white-space:nowrap}
   .top .wrap{padding-block:7px}
 }
 
@@ -305,6 +316,13 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 @media(prefers-reduced-motion:reduce){
   .storychip{animation:none}
 }
+/* mobile last so it wins over the base rules above */
+@media(max-width:640px){
+  .top nav.sitebar{gap:6px}
+  .top nav.sitebar a{font-size:13px;padding:6px 12px}
+  /* on phones keep only the two buttons that matter: the current page and the story back-button */
+  .top nav.sitebar a:not([aria-current]):not(.ghost){display:none}
+}
 
 </style>
 </head>
@@ -314,11 +332,8 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   <div class="wrap">
     <a class="brand" href="index.html">توماس <small>Hossam Thomas</small></a>
     <nav class="sitebar" aria-label="روابط الموقع">
-      <a href="#work" aria-current="page">أعمالي</a>
-      <a href="#skills">المهارات</a>
-      <a href="#cert">شهادات</a>
       <a class="ghost" href="index.html">حكايتي</a>
-      <a class="cta" href="contact.html">تواصل</a>
+      <a href="#work" aria-current="page">أعمالي</a>
     </nav>
   </div>
 </header>
