@@ -7,6 +7,8 @@
 <meta name="description" content="Hossam Thomas (Thomas) — on-camera content creator for brands and companies: the brand face on camera, from idea and script to presentation.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://hosamthomas.github.io/portfolio-en.html">
+<link rel="alternate" hreflang="ar" href="https://hosamthomas.github.io/portfolio.html">
+<link rel="alternate" hreflang="en" href="https://hosamthomas.github.io/portfolio-en.html">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Work | Hossam Thomas (Thomas)">
 <meta property="og:description" content="On-camera content creator for brands and companies — the brand face on camera, from idea and script to presentation.">
@@ -140,7 +142,6 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   .works{grid-template-columns:1fr}
   .facts{grid-template-columns:repeat(2,1fr)}
   .facts div:nth-child(3){border-inline-start:0}
-  .top nav a:not(.cta){display:none}
 }
 /* download bar (added; same palette as the page) */
 .dlbar{position:relative;display:inline-block}
@@ -232,7 +233,79 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 .skgroup h3{font-family:var(--f-body);font-weight:700;font-size:15px;color:var(--gold);letter-spacing:.06em;margin:0 0 14px}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
 .chips li{font-size:14.5px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.07);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;line-height:1.2}
-@media (max-width:720px){.skillgroups{grid-template-columns:1fr}}
+
+/* ===== shared site bar (same component on index / portfolio / portfolio-en) ===== */
+.sitebar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.sitebar a{font-family:var(--f-body);font-weight:700;font-size:14.5px;line-height:1.3;text-decoration:none;
+  padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);
+  transition:transform .15s,border-color .15s,color .15s,background .15s}
+.sitebar a:hover{transform:translateY(-2px);border-color:var(--purple);color:var(--purple)}
+.sitebar a[aria-current="page"]{background:var(--purple);border-color:var(--purple);color:#fff}
+.sitebar a[aria-current="page"]:hover{color:#fff}
+.sitebar a.ghost{border-color:var(--purple);color:var(--purple);background:#fff}
+.sitebar a.ghost:hover{background:rgba(91,42,134,.08);color:var(--purple)}
+.sitebar a.cta{background:var(--gold);border-color:var(--gold);color:#2a1f0a}
+.sitebar a.cta:hover{background:#c8961c;border-color:#c8961c;color:#2a1f0a}
+.top .wrap{flex-wrap:wrap;row-gap:6px;height:auto;min-height:62px;padding-block:8px}
+.brand{white-space:nowrap}
+@media(max-width:860px){
+  .sitebar{justify-content:flex-start;gap:5px;flex-wrap:wrap}
+  .sitebar a{font-size:12px;padding:5px 9px;white-space:nowrap}
+  .top .wrap{padding-block:7px}
+}
+
+/* ===== animated story chip ===== */
+.storychip{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--f-head);font-weight:700;
+  font-size:14px;color:var(--purple);background:#fff;border:1.5px solid var(--purple);border-radius:999px;padding:7px 16px;
+  margin-bottom:16px;box-shadow:0 8px 20px rgba(91,42,134,.16);animation:floaty 4.4s ease-in-out infinite}
+.storychip:hover{background:#f7f2fa}
+.storychip i{font-family:var(--f-body);font-style:normal;font-weight:400;font-size:12.5px;color:var(--ink2)}
+.storychip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+/* ===== skills as side boxes ===== */
+.skills-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:34px;align-items:start}
+.skills-rail{position:sticky;top:78px;display:grid;gap:14px}
+.skbox{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
+.skbox h3{font-family:var(--f-body);font-weight:700;font-size:12.5px;letter-spacing:.09em;color:var(--gold);margin:0 0 10px}
+.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.skgrid li{font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ink);background:rgba(91,42,134,.06);
+  border:1.5px solid var(--line);border-radius:9px;padding:8px 7px;text-align:center}
+.skbox:nth-child(2) .skgrid li{background:rgba(217,165,32,.1)}
+.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0}
+@media(max-width:860px){
+  .skills-layout{grid-template-columns:1fr;gap:20px}
+  .skills-main{order:1}
+  .skills-rail{order:2;position:static}
+  .skgrid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+}
+
+/* ===== find me here (logos) ===== */
+.findme h3{margin-bottom:14px}
+.social{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.social a{display:flex;align-items:center;gap:11px;text-decoration:none;padding:8px 10px;border:1.5px solid var(--line);
+  border-radius:12px;background:#fff;transition:transform .15s,border-color .15s,box-shadow .15s}
+.social a:hover{transform:translateY(-2px);border-color:var(--purple);box-shadow:0 10px 20px rgba(36,26,46,.1)}
+.social .si{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:10px;
+  background:rgba(91,42,134,.08);color:var(--purple)}
+.social .si svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.social .si.char{background:transparent;border:1.5px solid var(--line);overflow:hidden;padding:0}
+.social .si.char img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.social b{font-weight:700;font-size:15px;color:var(--ink)}
+.social .hd{margin-inline-start:auto;font-size:12.5px;color:var(--ink2);direction:ltr;font-weight:400}
+@media(prefers-reduced-motion:no-preference){
+  .storychip{animation-play-state:running}
+  .does .c,.vid,.skbox,.social li{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+  .does .c:nth-child(2){animation-delay:.05s}
+  .does .c:nth-child(3){animation-delay:.1s}
+  .does .c:nth-child(4){animation-delay:.15s}
+  .does .c:nth-child(5){animation-delay:.2s}
+}
+@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .storychip{animation:none}
+}
+
 </style>
 </head>
 <body>
@@ -240,11 +313,11 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html">Thomas <small>Hossam Thomas</small></a>
-    <nav>
-      <a href="#work">Work</a>
+    <nav class="sitebar" aria-label="Site links">
+      <a href="#work" aria-current="page">Work</a>
       <a href="#skills">Skills</a>
       <a href="#cert">Certificates</a>
-      <a href="index.html">My story</a>
+      <a class="ghost" href="index.html">My story</a>
       <a class="cta" href="contact.html">Contact</a>
     </nav>
   </div>
@@ -253,6 +326,8 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 <div class="wrap hero">
   <div class="grid">
     <div>
+      <a class="storychip" href="index.html"><span class="dot"></span>My story <i>read it in full</i></a>
+      <br>
       <span class="kicker">Portfolio</span>
       <h1>Hossam Thomas</h1>
       <p class="latin" lang="ar" dir="rtl">صانع محتوى · توماس</p>
@@ -347,22 +422,29 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 
 <section id="skills">
   <div class="wrap">
-    <h2><span class="u">Skills</span></h2>
-    <p class="sub">What I actually do — and the programs I use.</p>
-    <div class="skillgroups">
-      <div class="skgroup">
-        <h3>Skills</h3>
-        <ul class="chips">
+    <div class="skills-layout">
+      <aside class="skills-rail" aria-label="Skill boxes">
+        <div class="skbox">
+          <h3>Skills</h3>
+          <ul class="skgrid">
             <li>On-camera presenting</li>
             <li>Script writing</li>
             <li>Arabic copywriting</li>
-            <li>Portrait retouch</li>
-            <li>Graphic design</li>
-        </ul>
-      </div>
-      <div class="skgroup">
-        <h3>Programs and tools</h3>
-        <ul class="chips">
+            <li>Shooting</li>
+            <li>Lighting</li>
+            <li>Framing</li>
+            <li>Editing</li>
+            <li>Pacing</li>
+            <li>Sound</li>
+            <li>Graphics</li>
+            <li>Retouching</li>
+            <li>Social design</li>
+            <li>Prompt writing</li>
+          </ul>
+        </div>
+        <div class="skbox">
+          <h3>Programs and tools</h3>
+          <ul class="skgrid">
             <li>Photoshop</li>
             <li>Illustrator</li>
             <li>Premiere</li>
@@ -372,8 +454,13 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
             <li>Flow</li>
             <li>Claude</li>
             <li>Instinct</li>
-            <li>Prompt writing</li>
-        </ul>
+          </ul>
+        </div>
+      </aside>
+      <div class="skills-main">
+        <h2><span class="u">Skills</span></h2>
+        <p class="sub">Boxes on the side: what I actually do, and the programs I use.</p>
+        <p class="skills-note">The work runs in one line: idea, script, camera and lighting, editing and sound, then graphics and retouch. The boxes on the side are the tools behind each step.</p>
       </div>
     </div>
   </div>
@@ -485,15 +572,15 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
       <p>I like to understand a thing before I do it, try it myself and then try it again better. For me video is not just a camera — it is an idea, a pace, a sound, and one small detail that makes the difference.</p>
       <p class="quote">"Doing something I thought I could never do" — that is the best feeling I know.</p>
     </div>
-    <div class="card">
+    <div class="card findme">
       <h3>Find me here</h3>
-      <div class="links">
-        <a href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">YouTube <span>/@HosamThomas</span></a>
-        <a href="https://www.tiktok.com/@hossam_thomas" target="_blank" rel="noopener">TikTok <span>/@hossam_thomas</span></a>
-        <a href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener">Instagram <span>/hosamthomas</span></a>
-        <a href="index.html">My full story <span>the site</span></a>
-        <a href="contact.html">Talk to me <span>contact page</span></a>
-      </div>
+      <ul class="social">
+        <li><a href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.4l5 2.6-5 2.6z"/></svg></span><b>YouTube</b><span class="hd">@HosamThomas</span></a></li>
+        <li><a href="https://www.tiktok.com/@hossam_thomas" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4v9.6a3.6 3.6 0 1 1-3.1-3.6"/><path d="M14.5 6.2c.5 1.9 1.9 3.1 4 3.3"/></svg></span><b>TikTok</b><span class="hd">@hossam_thomas</span></a></li>
+        <li><a href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.9" r="1.05" fill="currentColor" stroke="none"/></svg></span><b>Instagram</b><span class="hd">hosamthomas</span></a></li>
+        <li><a href="index.html"><span class="si char"><img src="assets/u/char-thomas.webp" alt="" width="34" height="34" loading="lazy"></span><b>My story</b><span class="hd">the site</span></a></li>
+        <li><a href="contact.html"><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12.2c0 3.9-3.8 7-8.5 7-1 0-2-.1-2.9-.4L4.2 20.3l1.2-3.4C4 15.5 3.5 13.9 3.5 12.2c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7z"/><path d="M9 12h.01M12 12h.01M15 12h.01"/></svg></span><b>Talk to me</b><span class="hd">contact page</span></a></li>
+      </ul>
     </div>
   </div>
 </section>
