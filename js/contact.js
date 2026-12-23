@@ -4,7 +4,6 @@
   var root = document.getElementById('contact');
   function render() {
     var c = C.data.contact;
-    document.title = c.name + ' | ' + c.title;
     var back = document.getElementById('back-link');
     back.textContent = c.back; back.setAttribute('href', C.href('index.html'));
     var cover = C.asset(c.cover), prof = C.asset(c.profile);
