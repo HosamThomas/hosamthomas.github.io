@@ -1,146 +1,70 @@
-# Hossam Thomas — Portfolio
+# Hossam Thomas
 
-> Hossam Thomas — On-camera content creator
-> Cairo, Egypt · open to work and internships
-> +20 10 2648 8224 · hosamthomas5@gmail.com · https://hosamthomas.github.io
-> YouTube youtube.com/@HosamThomas · Instagram instagram.com/hosamthomas
+ON-CAMERA CONTENT CREATOR
+Cairo, Egypt · Open to work and internships
+01026488224 · hosamthomas5@gmail.com · hosamthomas.github.io
 
-**Hossam Thomas**
-
-Arabic video content — from idea to publish
-
-On-camera content creator for brands and companies. I present the content — from idea and script to camera.
-
-Open to work and internships · Cairo
-
-29 published videos · McKinsey.org Forward program · Graphic design in a print shop · six years behind a camera
+I present the content myself: the brand face on camera, from idea and script to camera, for companies and brands.
 
 ## Who I am
 
-An Egyptian content creator. I present the content myself, on camera.
+I started with photography and spent six years with a camera, then graphic design in a print shop, then content creation. Before all of that, years of hands-on work in factories, workshops and sales - it taught me to finish the job, whatever it takes.
 
-I started with shooting: six years with a camera taught me light and framing. Then graphic design in a print shop, then content creation. Before all of that came years of hands-on work in factories, workshops and sales, which taught me to finish the job whatever it takes.
+I like to understand a thing before I do it, try it myself and then try it again better. For me video is not just a camera: an idea, a pace, a sound, and one small detail that makes the difference.
 
-I like to understand a thing before I make it, then try it myself and try again, better. Video to me is not just a camera: it is an idea, a rhythm, a sound, and one small detail that makes the difference.
-
-“Making something I once thought I could not make” is the best feeling I know.
-
-### Find me here
-
-## Stories
-
-Not a CV — things that actually happened, and that explain how I work.
-
-I was working in photography at a company, and under the office there was a restaurant called Thomas. One day a client misunderstood and thought my name was Thomas, and the name stuck. I am Hossam, but most people know me as Thomas.
-
-I worked in photography for about six years, collecting cameras, lenses and gear one after another. Then one incident took all of it, and the months that followed were hard; I stopped posting photos for a while.
-
-I have worked a lot of jobs: aluminium, glass, tissue, biscuit and chocolate packaging factories, hands-on work in workshops, sales, and then the camera and the computer. That is what taught me to finish a job whatever it takes.
-
-The full story — the name, the gear that was lost, and the work it taught me — lives on my story page.
-
-Album · 43 photos
+"Doing something I thought I could never do" - that is the best feeling I know.
 
 ## How I work
 
-The content is what I present — shooting, editing and design are tools I use along the way.
-
-We shape the idea and the script together, then I go on camera and present the content.
-
-Lighting, framing and shooting are tools I use — not a service I hand off to someone else.
-
-Editing, rhythm and sound are tuned with me until the cut is ready to publish.
-
-Graphics and retouching are tools too, used when the content needs them.
-
-Then the content goes out under the brand's name — with me on camera.
+01. The brand face on camera — I present the content myself, in the company voice, from the first frame to the last.
+02. Idea and script — I get the idea and write the script that gets said: simple Arabic that lands without circling.
+03. Shooting and light — Tools I use: camera and phone, lighting and framing.
+04. Editing and sound — Tools I use: pacing, cuts, titles, music and clean sound.
+05. Graphics and retouch — Tools I use: print and social design, portrait retouch in Photoshop.
 
 ## Published work
 
-Videos on my YouTube channel — I present them.
+- Why so many people fail at self-development content
+- What changed in us, and why did we get this lost
+- Failing is not the shame - never failing is
+- Do not lose Ramadan like every year
 
-### ليه ناس كتير بتفشل بسبب محتوى تطوير الذات؟
+The channel holds 29 videos, plus short content on TikTok and Instagram.
 
-Presented
+## Skills
 
-### إيه اللي اتغير فينا؟ وليه بقينا تايهين كده؟
+- Presenting and writing: On-camera presenting, Script writing, Arabic copywriting, Prompt writing
+- Shooting: Camera and phone shooting, Lighting, Framing
+- Editing and sound: Video editing, Pacing, Audio cleanup
+- Graphics: Print design, Social design, Portrait retouch
 
-Presented
-
-### الفشل مش عيب… العيب إنك ما تفشلش
-
-Presented
-
-### متضيعش رمضان زي كل سنة… شوف الفيديو ده
-
-Presented
-
-The channel holds 29 videos , with short-form work on TikTok and Instagram too.
-
-## Reels
-
-The last four reels on Instagram — presented by me.
-
-More reels on Instagram — @hosamthomas
+Programs and tools: Photoshop · Illustrator · Premiere · CapCut · ChatGPT · Gemini · Flow · Claude
 
 ## Projects
 
-Things I build myself, from the first idea to launch.
-
-### A booking site for barbershops
-
-An Arabic booking and sales page for barbershops: the customer opens the link on their phone, picks the service, the barber and the time, and gets a queue number, with no account, no sign-up and no app to install. The barber sees the day’s bookings, the money taken, reports and expenses on his own phone, and gets a notification for every booking or cancellation.
-
-Two live demo sites — you can book on either from your phone.
+- Online booking website (Personal project) — A site that lets a client book an appointment, follow their account, and see the available services and barbers.
 
 ## Certificates
 
-Ten certificates, each with its own image. Open one to see the original PDF.
+Ten certificates: the McKinsey.org Forward program, and nine attendance certificates from the Yanfaa platform.
 
-Tools: ChatGPT · Gemini · Flow · Claude · Instinct · prompt writing
-
-### McKinsey.org Forward program Completion badge
-
-McKinsey.org · 11 December 2026
-
-An online program in future skills: McKinsey’s approach to problem solving, communicating with impact, an adaptable mindset, and the basics of digital tools. Alongside it I hold nine attendance certificates in content creation and writing (September 2026).
-
-### فن صناعة المحتوى
-
-Islam Hussein · 17 September 2026
-
-### Comedy Writing
-
-Islam Hussein · 17 September 2026
-
-### The Origins Of Scriptwriting
-
-Islam Hussein · 17 September 2026
-
-### Reels From Scratch To Screen
-
-Islam Hussein · 18 September 2026
-
-### أساسيات الكتابة ١
-
-Islam Hussein · 21 September 2026
-
-### أساسيات الكتابة ٢
-
-Islam Hussein · 21 September 2026
-
-### أساسيات الكتابة ٣
-
-Islam Hussein · 21 September 2026
-
-### Content Secrets | Easy Trending Guide
-
-Islam Hussein · 21 September 2026
-
-### Low Budget Content Creation
-
-Islam Hussein · 21 September 2026
+- McKinsey.org Forward program — Completion badge · McKinsey.org · 11 December 2026
+  An online program in future skills: McKinsey's approach to problem solving, communicating with impact, an adaptable mindset, and the basics of digital tools.
+- The Art Of Content Creation — Eman Sobhy · 17 September 2026
+- Comedy Writing — Mahmoud El Far · 17 September 2026
+- The Origins Of Scriptwriting — Nourhan Ezz · 17 September 2026
+- Reels From Scratch To Screen — Malak Hatem · 18 September 2026
+- Writing Fundamentals 1 — Rehab Hany · 21 September 2026
+- Writing Fundamentals 2 — Rehab Hany · 21 September 2026
+- Writing Fundamentals 3 — Rehab Hany · 21 September 2026
+- Content Secrets | Easy Trending Guide — Yehia Kariem · 21 September 2026
+- Low Budget Content Creation — Abdelrahman Magdy · 21 September 2026
 
 ## Contact
 
-Open to work and internships in Cairo — send me the project details and I will reply.
+- Phone / WhatsApp: 01026488224
+- Email: hosamthomas5@gmail.com
+- Website: hosamthomas.github.io
+- YouTube: youtube.com/@HosamThomas
+- TikTok: tiktok.com/@hossam_thomas
+- Instagram: instagram.com/hosamthomas
