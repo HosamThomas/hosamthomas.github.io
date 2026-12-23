@@ -81,7 +81,9 @@ h2 .u::after{content:'';position:absolute;inset-inline:-4px;bottom:2px;height:9p
 .rule{border:0;border-top:2px dashed var(--line);margin:0}
 
 /* what i do */
-.does{display:grid;grid-template-columns:repeat(auto-fit,minmax(186px,1fr));gap:16px}
+.does{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.does{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.does{grid-template-columns:1fr}}
 .does .c{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:18px 18px 20px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
 .does .c:nth-child(2n){transform:rotate(.7deg)}
 .does .c:nth-child(3n){transform:rotate(-.6deg)}
