@@ -20,7 +20,6 @@ I like to understand a thing before I do it, try it myself and then try it again
 02. Idea and script — I get the idea and write the script that gets said: simple Arabic that lands without circling.
 03. Shooting and light — Tools I use: camera and phone, lighting and framing.
 04. Editing and sound — Tools I use: pacing, cuts, titles, music and clean sound.
-05. Graphics and retouch — Tools I use: print and social design, portrait retouch in Photoshop.
 
 ## Published work
 
