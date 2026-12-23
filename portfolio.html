@@ -274,22 +274,66 @@ footer .wrap{padding-inline:20px}
 .storychip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 
-/* ===== skills as side boxes ===== */
-.skills-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:34px;align-items:start}
-.skills-rail{position:sticky;top:78px;display:grid;gap:14px}
-.skbox{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
-.skbox h3{font-family:var(--f-body);font-weight:700;font-size:12.5px;letter-spacing:.09em;color:var(--gold);margin:0 0 10px}
-.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.skgrid li{font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ink);background:rgba(91,42,134,.06);
-  border:1.5px solid var(--line);border-radius:9px;padding:8px 7px;text-align:center}
-.skbox:nth-child(2) .skgrid li{background:rgba(217,165,32,.1)}
-.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0}
-@media(max-width:860px){
-  .skills-layout{grid-template-columns:1fr;gap:20px}
-  .skills-main{order:1}
-  .skills-rail{order:2;position:static}
-  .skgrid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+/* ===== reels (4 posters) ===== */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.reel{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--card);border:1.5px solid var(--line);
+  border-radius:16px;box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s,border-color .18s,box-shadow .18s}
+.reel:hover{transform:translateY(-3px);border-color:var(--purple);box-shadow:0 14px 30px rgba(36,26,46,.14)}
+.reel .rth{position:relative;aspect-ratio:9/16;overflow:hidden;background:#1b1424}
+.reel .rth img{width:100%;height:100%;object-fit:cover}
+.reel .play{position:absolute;inset:0;display:grid;place-items:center}
+.reel .play i{width:46px;height:46px;border-radius:50%;background:rgba(251,245,230,.94);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.reel .play i::before{content:'';display:block;width:0;height:0;border-inline-start:14px solid var(--purple);border-block:9px solid transparent;margin-inline-start:3px}
+.reel .rtxt{padding:12px 13px 14px;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
+.reel .rtxt .tag{margin:0;font-size:11.5px}
+.reel .rgo{font-size:12.5px;font-weight:700;color:var(--gold)}
+@media(max-width:860px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* about solo + contact row */
+.about.solo{grid-template-columns:minmax(0,1fr)}
+.about.solo>div{max-width:50em}
+.contact-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+
+/* ===== projects (two cards, same card language as the video cards) ===== */
+.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s, box-shadow .18s}
+.proj:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,26,46,.14)}
+.proj .th{display:block;position:relative;aspect-ratio:16/9;background:#efe6d4;overflow:hidden;border-bottom:1.5px solid var(--line)}
+.proj .th img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.proj .txt{padding:14px 16px 16px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.proj .txt h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 6px;line-height:1.5;color:var(--ink)}
+.proj .txt p{margin:0 0 14px;font-size:14px;color:var(--ink2)}
+.proj .btn{margin-top:auto;font-size:15px;padding:9px 16px;border-radius:12px}
+@media(max-width:720px){.projs{grid-template-columns:1fr}}
+
+/* ===== skills as side boxes: 4 designed group cards ===== */
+.skills-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
+.skills-rail{display:grid;gap:11px;align-content:start}
+.skgroup{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
+.skgroup h3{display:flex;align-items:center;gap:8px;font-family:var(--f-body);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--ink);margin:0 0 9px}
+.skgroup h3 svg{width:15px;height:15px;flex:0 0 15px;stroke:var(--purple);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.skgrid li{display:flex;align-items:center;justify-content:center;text-align:center;min-height:32px;
+  font-size:11.5px;font-weight:700;line-height:1.28;color:var(--ink);background:rgba(91,42,134,.055);
+  border:1.5px solid var(--line);border-radius:8px;padding:5px 6px;
+  transition:transform .15s,border-color .15s,background .15s}
+.skgroup.g2 .skgrid li{background:rgba(217,165,32,.1)}
+.skgrid li:hover{transform:translateY(-1px);border-color:rgba(91,42,134,.34)}
+.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0 0 18px}
+@media(prefers-reduced-motion:no-preference){
+  .skills-rail.in .skgroup{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+  .skills-rail.in .skgroup:nth-child(2){animation-delay:.07s}
+  .skills-rail.in .skgroup:nth-child(3){animation-delay:.14s}
+  .skills-rail.in .skgroup:nth-child(4){animation-delay:.21s}
+  .skills-rail.in .skgrid li{animation:skIn .42s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*.012s)}
 }
+@keyframes skIn{from{opacity:0;transform:translateY(5px) scale(.985)}to{opacity:1;transform:none}}
+@media(max-width:860px){
+  .skills-layout{grid-template-columns:1fr;gap:20px;align-items:start}
+  .skills-rail{grid-template-columns:1fr}
+}
+@media(max-width:560px){.skills-rail{grid-template-columns:1fr}}
 
 /* ===== find me here (logos) ===== */
 .findme h3{margin-bottom:14px}
@@ -437,51 +481,131 @@ footer .wrap{padding-inline:20px}
 
 <section id="skills">
   <div class="wrap">
+    <h2><span class="u">المهارات</span></h2>
+    <p class="sub">أربع مجموعات: مهارات شخصية، كتابة ومحتوى، إنتاج، وتكنولوجيا وتطوير.</p>
     <div class="skills-layout">
+      <div class="skills-main">
+        <p class="skills-note">الشغل عندي بيمشي في خط واحد: فكرة، سكريبت، كاميرا وإضاءة، مونتاج وصوت، وبعدين جرافيك وريتوش. كل مجموعة من الأربعة دي جاية من شهادة خلّصتها، من الكتابة والكوميدي للإنتاج والتكنولوجيا.</p>
+        <a class="btn" href="#cert">شهاداتي</a>
+      </div>
       <aside class="skills-rail" aria-label="مربعات المهارات">
-        <div class="skbox">
-          <h3>مهارات</h3>
+        <div class="skgroup g1">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.6" cy="8.4" r="2.9"/><circle cx="16.4" cy="9.2" r="2.4"/><path d="M3.4 19.6c0-2.7 2.3-4.6 5.2-4.6s5.2 1.9 5.2 4.6"/><path d="M15.2 15.3c2.3-.2 4.4 1.6 4.4 4.3"/></svg>مهارات شخصية</h3>
           <ul class="skgrid">
-            <li>تقديم قدام الكاميرا</li>
-            <li>كتابة سكريبت</li>
-            <li>كتابة عربي</li>
-            <li>تصوير</li>
-            <li>إضاءة</li>
-            <li>كادر وتكوين</li>
-            <li>مونتاج</li>
-            <li>إيقاع</li>
-            <li>صوت</li>
-            <li>جرافيك</li>
-            <li>ريتوش</li>
-            <li>تصميم سوشيال</li>
-            <li>كتابة برومبتس</li>
+            <li style="--i:0">التواصل</li>
+            <li style="--i:1">العرض والتقديم</li>
+            <li style="--i:2">الذكاء العاطفي</li>
+            <li style="--i:3">حل المشاكل</li>
+            <li style="--i:4">إدارة الوقت</li>
+            <li style="--i:5">التعلم السريع</li>
+            <li style="--i:6">الشغل المستقل</li>
           </ul>
         </div>
-        <div class="skbox">
-          <h3>برامج وأدوات</h3>
+        <div class="skgroup g2">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.3-.9L19.2 8.2a2.15 2.15 0 0 0-3-3L5.1 16.1z"/><path d="M14.9 6.5l3 3"/></svg>الكتابة والمحتوى</h3>
           <ul class="skgrid">
-            <li>Photoshop</li>
-            <li>Illustrator</li>
-            <li>Premiere</li>
-            <li>CapCut</li>
-            <li>ChatGPT</li>
-            <li>Gemini</li>
-            <li>Flow</li>
-            <li>Claude</li>
-            <li>Instinct</li>
+            <li style="--i:0">كتابة سكريبت</li>
+            <li style="--i:1">كتابة عربي</li>
+            <li style="--i:2">كتابة كوميدي</li>
+            <li style="--i:3">بناء فكرة المحتوى</li>
+            <li style="--i:4">سرد القصة</li>
+          </ul>
+        </div>
+        <div class="skgroup g3">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="7" width="13" height="10" rx="2.6"/><path d="M15.8 11.1l5.4-3.1v8.1l-5.4-3.1z"/></svg>الإنتاج</h3>
+          <ul class="skgrid">
+            <li style="--i:0">تصوير</li>
+            <li style="--i:1">إضاءة</li>
+            <li style="--i:2">كادر</li>
+            <li style="--i:3">مونتاج</li>
+            <li style="--i:4">إيقاع</li>
+            <li style="--i:5">صوت</li>
+            <li style="--i:6">ريتوش بورتريه</li>
+            <li style="--i:7">تصميم جرافيك</li>
+            <li style="--i:8">تصميم سوشيال</li>
+          </ul>
+        </div>
+        <div class="skgroup g4">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2.2"/><path d="M10.4 3.6v2.2M13.6 3.6v2.2M10.4 18.2v2.2M13.6 18.2v2.2M3.6 10.4h2.2M3.6 13.6h2.2M18.2 10.4h2.2M18.2 13.6h2.2"/></svg>التكنولوجيا والتطوير</h3>
+          <ul class="skgrid">
+            <li style="--i:0">أدوات AI</li>
+            <li style="--i:1">كتابة برومبتس</li>
+            <li style="--i:2">Photoshop</li>
+            <li style="--i:3">Illustrator</li>
+            <li style="--i:4">Premiere</li>
+            <li style="--i:5">CapCut</li>
+            <li style="--i:6">ChatGPT</li>
+            <li style="--i:7">Gemini</li>
+            <li style="--i:8">Flow</li>
+            <li style="--i:9">Claude</li>
+            <li style="--i:10">بناء وإدارة موقع</li>
           </ul>
         </div>
       </aside>
-      <div class="skills-main">
-        <h2><span class="u">المهارات</span></h2>
-        <p class="sub">مربعات على الجنب: اللي بعمله فعلاً، والبرامج اللي بستخدمها.</p>
-        <p class="skills-note">الشغل عندي بيمشي في خط واحد: فكرة، سكريبت، كاميرا وإضاءة، مونتاج وصوت، وبعدين جرافيك وريتوش. المربعات اللي على الجنب هي الأدوات اللي بتحرّك كل خطوة من دول.</p>
-      </div>
     </div>
   </div>
 </section>
 
 <div class="cert-import">
+<section id="projects">
+  <div class="wrap">
+    <h2><span class="u">مشاريع</span></h2>
+    <p class="sub">حاجتين أنا عملتهم ونازلين على النت.</p>
+    <div class="projs">
+
+      <article class="proj">
+        <a class="th" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-thomas.jpg" alt="الصفحة الرئيسية لموقع THOMAS" loading="lazy"></a>
+        <div class="txt">
+          <span class="tag">موقع حجز · صالون حلاقة</span>
+          <h3>THOMAS — حجز ميعاد أونلاين</h3>
+          <p>١٠ خدمات بأسعارها، فريق من ٦ حلاقين، المواعيد المتاحة قدام العميل، وعروض خصم بتتحسب على ميعاد الحجز نفسه.</p>
+          <a class="btn" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener">افتح الموقع</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="th" href="https://shlpy.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-shlpy.jpg" alt="الصفحة الرئيسية لموقع شلبي" loading="lazy"></a>
+        <div class="txt">
+          <span class="tag">موقع حجز · صالون حلاقة</span>
+          <h3>شلبي — حجز ميعاد أونلاين</h3>
+          <p>نفس الفكرة لصالون شلبي في الزقازيق: الخدمات والأسعار، فريق من ٥ حلاقين، الحجز أونلاين، والخصومات على المواعيد.</p>
+          <a class="btn" href="https://shlpy.pages.dev/" target="_blank" rel="noopener">افتح الموقع</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="reels">
+  <div class="wrap">
+    <h2><span class="u">ريلز</span></h2>
+    <p class="sub">آخر ٤ ريلز على إنستجرام — تقديم ومحتوى.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/DWEgabzDBXb/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-1.webp" width="480" height="852" alt="ريل ١ على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DWB5iDPDNDN/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-2.webp" width="480" height="852" alt="ريل ٢ على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DV-z5wHOkT_/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-3.webp" width="480" height="852" alt="ريل ٣ على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DV5qcTHsOAv/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-4.webp" width="480" height="852" alt="ريل ٤ على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+    </div>
+    <div class="channel">
+      <p>فيه ريلز أكتر على <b>إنستجرام</b> — <span dir="ltr">@hosamthomas</span></p>
+      <a class="btn" href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener">إنستجرام</a>
+    </div>
+  </div>
+</section>
+
 <section id="cert" class="divided">
   <div class="wrap">
     <h2>شهادات</h2>
@@ -580,12 +704,25 @@ footer .wrap{padding-inline:20px}
 </div>
 
 <section id="about">
-  <div class="wrap about">
+  <div class="wrap about solo">
     <div>
       <h2><span class="u">مين أنا</span></h2>
       <p>بدأت بالتصوير واشتغلت ست سنين بكاميرا، بعدها جرافيك ديزاين في مطبعة، وبعدها صناعة المحتوى. وقبل ده كله، سنين شغل بالإيد في مصانع وورش وبيع — علّمتني إني أخلّص الشغل مهما كان.</p>
       <p>بحب أفهم الحاجة قبل ما أعملها، وبجرّب بنفسي وأعيد التجربة بشكل أحسن. الفيديو عندي مش كاميرا وبس — فكرة، وإيقاع، وصوت، وتفصيلة صغيرة بتفرق.</p>
       <p class="quote">«أعمل حاجة كنت فاكر إني مش هعرف أعملها» — ده أحلى إحساس عندي.</p>
+    </div>
+      </div>
+</section>
+
+<section id="contact">
+  <div class="wrap about">
+    <div>
+      <h2><span class="u">تواصل</span></h2>
+      <p class="sub">متاح للشغل والتدريب في القاهرة — ابعتلي تفاصيل المشروع وأرد عليك.</p>
+      <div class="contact-acts">
+        <a class="btn primary" href="mailto:hosamthomas5@gmail.com">ابعتلي إيميل</a>
+        <a class="btn" href="contact.html">صفحة التواصل</a>
+      </div>
     </div>
     <div class="card findme">
       <h3>تلاقيني هنا</h3>
@@ -607,5 +744,16 @@ footer .wrap{padding-inline:20px}
   </div>
 </footer>
 
+<script>
+(function(){
+  var r=document.querySelector('.skills-rail');
+  if(!r) return;
+  if(!('IntersectionObserver' in window)){r.classList.add('in');return;}
+  var io=new IntersectionObserver(function(es){
+    for(var i=0;i<es.length;i++){if(es[i].isIntersecting){r.classList.add('in');io.disconnect();break;}}
+  },{threshold:.1});
+  io.observe(r);
+})();
+</script>
 </body>
 </html>

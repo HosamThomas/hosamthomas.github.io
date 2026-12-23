@@ -274,22 +274,66 @@ footer .wrap{padding-inline:20px}
 .storychip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 
-/* ===== skills as side boxes ===== */
-.skills-layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:34px;align-items:start}
-.skills-rail{position:sticky;top:78px;display:grid;gap:14px}
-.skbox{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
-.skbox h3{font-family:var(--f-body);font-weight:700;font-size:12.5px;letter-spacing:.09em;color:var(--gold);margin:0 0 10px}
-.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.skgrid li{font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ink);background:rgba(91,42,134,.06);
-  border:1.5px solid var(--line);border-radius:9px;padding:8px 7px;text-align:center}
-.skbox:nth-child(2) .skgrid li{background:rgba(217,165,32,.1)}
-.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0}
-@media(max-width:860px){
-  .skills-layout{grid-template-columns:1fr;gap:20px}
-  .skills-main{order:1}
-  .skills-rail{order:2;position:static}
-  .skgrid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+/* ===== reels (4 posters) ===== */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.reel{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--card);border:1.5px solid var(--line);
+  border-radius:16px;box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s,border-color .18s,box-shadow .18s}
+.reel:hover{transform:translateY(-3px);border-color:var(--purple);box-shadow:0 14px 30px rgba(36,26,46,.14)}
+.reel .rth{position:relative;aspect-ratio:9/16;overflow:hidden;background:#1b1424}
+.reel .rth img{width:100%;height:100%;object-fit:cover}
+.reel .play{position:absolute;inset:0;display:grid;place-items:center}
+.reel .play i{width:46px;height:46px;border-radius:50%;background:rgba(251,245,230,.94);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.reel .play i::before{content:'';display:block;width:0;height:0;border-inline-start:14px solid var(--purple);border-block:9px solid transparent;margin-inline-start:3px}
+.reel .rtxt{padding:12px 13px 14px;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
+.reel .rtxt .tag{margin:0;font-size:11.5px}
+.reel .rgo{font-size:12.5px;font-weight:700;color:var(--gold)}
+@media(max-width:860px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* about solo + contact row */
+.about.solo{grid-template-columns:minmax(0,1fr)}
+.about.solo>div{max-width:50em}
+.contact-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+
+/* ===== projects (two cards, same card language as the video cards) ===== */
+.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s, box-shadow .18s}
+.proj:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(36,26,46,.14)}
+.proj .th{display:block;position:relative;aspect-ratio:16/9;background:#efe6d4;overflow:hidden;border-bottom:1.5px solid var(--line)}
+.proj .th img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.proj .txt{padding:14px 16px 16px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.proj .txt h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 6px;line-height:1.5;color:var(--ink)}
+.proj .txt p{margin:0 0 14px;font-size:14px;color:var(--ink2)}
+.proj .btn{margin-top:auto;font-size:15px;padding:9px 16px;border-radius:12px}
+@media(max-width:720px){.projs{grid-template-columns:1fr}}
+
+/* ===== skills as side boxes: 4 designed group cards ===== */
+.skills-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
+.skills-rail{display:grid;gap:11px;align-content:start}
+.skgroup{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 6px 0 rgba(36,26,46,.05)}
+.skgroup h3{display:flex;align-items:center;gap:8px;font-family:var(--f-body);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--ink);margin:0 0 9px}
+.skgroup h3 svg{width:15px;height:15px;flex:0 0 15px;stroke:var(--purple);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.skgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.skgrid li{display:flex;align-items:center;justify-content:center;text-align:center;min-height:32px;
+  font-size:11.5px;font-weight:700;line-height:1.28;color:var(--ink);background:rgba(91,42,134,.055);
+  border:1.5px solid var(--line);border-radius:8px;padding:5px 6px;
+  transition:transform .15s,border-color .15s,background .15s}
+.skgroup.g2 .skgrid li{background:rgba(217,165,32,.1)}
+.skgrid li:hover{transform:translateY(-1px);border-color:rgba(91,42,134,.34)}
+.skills-note{font-size:16.5px;line-height:1.95;color:var(--ink2);max-width:34em;margin:0 0 18px}
+@media(prefers-reduced-motion:no-preference){
+  .skills-rail.in .skgroup{animation:rise .5s cubic-bezier(.2,.7,.3,1) both}
+  .skills-rail.in .skgroup:nth-child(2){animation-delay:.07s}
+  .skills-rail.in .skgroup:nth-child(3){animation-delay:.14s}
+  .skills-rail.in .skgroup:nth-child(4){animation-delay:.21s}
+  .skills-rail.in .skgrid li{animation:skIn .42s cubic-bezier(.2,.7,.3,1) both;animation-delay:calc(var(--i,0)*.012s)}
 }
+@keyframes skIn{from{opacity:0;transform:translateY(5px) scale(.985)}to{opacity:1;transform:none}}
+@media(max-width:860px){
+  .skills-layout{grid-template-columns:1fr;gap:20px;align-items:start}
+  .skills-rail{grid-template-columns:1fr}
+}
+@media(max-width:560px){.skills-rail{grid-template-columns:1fr}}
 
 /* ===== find me here (logos) ===== */
 .findme h3{margin-bottom:14px}
@@ -437,51 +481,131 @@ footer .wrap{padding-inline:20px}
 
 <section id="skills">
   <div class="wrap">
+    <h2><span class="u">Skills</span></h2>
+    <p class="sub">Four groups: soft skills, writing and content, production, and tech.</p>
     <div class="skills-layout">
-      <aside class="skills-rail" aria-label="Skill boxes">
-        <div class="skbox">
-          <h3>Skills</h3>
+      <div class="skills-main">
+        <p class="skills-note">The work runs in one line: idea, script, camera and lighting, editing and sound, then graphics and retouch. Every one of these four groups comes from a certificate I finished, from writing and comedy to production and tech.</p>
+        <a class="btn" href="#cert">My certificates</a>
+      </div>
+      <aside class="skills-rail" aria-label="Skill groups">
+        <div class="skgroup g1">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.6" cy="8.4" r="2.9"/><circle cx="16.4" cy="9.2" r="2.4"/><path d="M3.4 19.6c0-2.7 2.3-4.6 5.2-4.6s5.2 1.9 5.2 4.6"/><path d="M15.2 15.3c2.3-.2 4.4 1.6 4.4 4.3"/></svg>Soft skills</h3>
           <ul class="skgrid">
-            <li>On-camera presenting</li>
-            <li>Script writing</li>
-            <li>Arabic copywriting</li>
-            <li>Shooting</li>
-            <li>Lighting</li>
-            <li>Framing</li>
-            <li>Editing</li>
-            <li>Pacing</li>
-            <li>Sound</li>
-            <li>Graphics</li>
-            <li>Retouching</li>
-            <li>Social design</li>
-            <li>Prompt writing</li>
+            <li style="--i:0">Communication</li>
+            <li style="--i:1">Presenting</li>
+            <li style="--i:2">Emotional intelligence</li>
+            <li style="--i:3">Problem solving</li>
+            <li style="--i:4">Time management</li>
+            <li style="--i:5">Fast learning</li>
+            <li style="--i:6">Working independently</li>
           </ul>
         </div>
-        <div class="skbox">
-          <h3>Programs and tools</h3>
+        <div class="skgroup g2">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.3-.9L19.2 8.2a2.15 2.15 0 0 0-3-3L5.1 16.1z"/><path d="M14.9 6.5l3 3"/></svg>Writing and content</h3>
           <ul class="skgrid">
-            <li>Photoshop</li>
-            <li>Illustrator</li>
-            <li>Premiere</li>
-            <li>CapCut</li>
-            <li>ChatGPT</li>
-            <li>Gemini</li>
-            <li>Flow</li>
-            <li>Claude</li>
-            <li>Instinct</li>
+            <li style="--i:0">Scriptwriting</li>
+            <li style="--i:1">Arabic writing</li>
+            <li style="--i:2">Comedy writing</li>
+            <li style="--i:3">Content ideation</li>
+            <li style="--i:4">Storytelling</li>
+          </ul>
+        </div>
+        <div class="skgroup g3">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="7" width="13" height="10" rx="2.6"/><path d="M15.8 11.1l5.4-3.1v8.1l-5.4-3.1z"/></svg>Production</h3>
+          <ul class="skgrid">
+            <li style="--i:0">Shooting</li>
+            <li style="--i:1">Lighting</li>
+            <li style="--i:2">Framing</li>
+            <li style="--i:3">Editing</li>
+            <li style="--i:4">Pacing</li>
+            <li style="--i:5">Sound</li>
+            <li style="--i:6">Portrait retouch</li>
+            <li style="--i:7">Graphic design</li>
+            <li style="--i:8">Social design</li>
+          </ul>
+        </div>
+        <div class="skgroup g4">
+          <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2.2"/><path d="M10.4 3.6v2.2M13.6 3.6v2.2M10.4 18.2v2.2M13.6 18.2v2.2M3.6 10.4h2.2M3.6 13.6h2.2M18.2 10.4h2.2M18.2 13.6h2.2"/></svg>Tech and growth</h3>
+          <ul class="skgrid">
+            <li style="--i:0">AI tools</li>
+            <li style="--i:1">Prompt writing</li>
+            <li style="--i:2">Photoshop</li>
+            <li style="--i:3">Illustrator</li>
+            <li style="--i:4">Premiere</li>
+            <li style="--i:5">CapCut</li>
+            <li style="--i:6">ChatGPT</li>
+            <li style="--i:7">Gemini</li>
+            <li style="--i:8">Flow</li>
+            <li style="--i:9">Claude</li>
+            <li style="--i:10">Building my own site</li>
           </ul>
         </div>
       </aside>
-      <div class="skills-main">
-        <h2><span class="u">Skills</span></h2>
-        <p class="sub">Boxes on the side: what I actually do, and the programs I use.</p>
-        <p class="skills-note">The work runs in one line: idea, script, camera and lighting, editing and sound, then graphics and retouch. The boxes on the side are the tools behind each step.</p>
-      </div>
     </div>
   </div>
 </section>
 
 <div class="cert-import">
+<section id="projects">
+  <div class="wrap">
+    <h2><span class="u">Projects</span></h2>
+    <p class="sub">Two things I built myself, both live.</p>
+    <div class="projs">
+
+      <article class="proj">
+        <a class="th" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-thomas.jpg" alt="THOMAS site homepage" loading="lazy"></a>
+        <div class="txt">
+          <span class="tag">Booking site · barbershop</span>
+          <h3>THOMAS — online booking</h3>
+          <p>Ten services with prices, a team of six barbers, open slots the customer picks from, and discounts worked out on the booked slot itself.</p>
+          <a class="btn" href="https://thomas-barber.pages.dev/" target="_blank" rel="noopener">Open the site</a>
+        </div>
+      </article>
+
+      <article class="proj">
+        <a class="th" href="https://shlpy.pages.dev/" target="_blank" rel="noopener"><img src="assets/pf/proj-shlpy.jpg" alt="Shlpy site homepage" loading="lazy"></a>
+        <div class="txt">
+          <span class="tag">Booking site · barbershop</span>
+          <h3>Shlpy — online booking</h3>
+          <p>The same build for a barbershop in Zagazig: services and prices, a team of five barbers, online booking, and discounts on appointments.</p>
+          <a class="btn" href="https://shlpy.pages.dev/" target="_blank" rel="noopener">Open the site</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="reels">
+  <div class="wrap">
+    <h2><span class="u">Reels</span></h2>
+    <p class="sub">The last four reels on Instagram — presenting and content.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/DWEgabzDBXb/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-1.webp" width="480" height="852" alt="Reel 1 on Instagram" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch it on Instagram</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DWB5iDPDNDN/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-2.webp" width="480" height="852" alt="Reel 2 on Instagram" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch it on Instagram</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DV-z5wHOkT_/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-3.webp" width="480" height="852" alt="Reel 3 on Instagram" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch it on Instagram</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DV5qcTHsOAv/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-4.webp" width="480" height="852" alt="Reel 4 on Instagram" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Reel · Instagram</span><span class="rgo">Watch it on Instagram</span></div>
+      </a>
+    </div>
+    <div class="channel">
+      <p>More reels on <b>Instagram</b> — <span dir="ltr">@hosamthomas</span></p>
+      <a class="btn" href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+
 <section id="cert" class="divided">
   <div class="wrap">
     <h2>Certificates</h2>
@@ -580,12 +704,25 @@ footer .wrap{padding-inline:20px}
 </div>
 
 <section id="about">
-  <div class="wrap about">
+  <div class="wrap about solo">
     <div>
       <h2><span class="u">Who I am</span></h2>
       <p>I started with photography and spent six years with a camera, then graphic design in a print shop, then content creation. Before all of that, years of hands-on work in factories, workshops and sales — it taught me to finish the job, whatever it takes.</p>
       <p>I like to understand a thing before I do it, try it myself and then try it again better. For me video is not just a camera — it is an idea, a pace, a sound, and one small detail that makes the difference.</p>
       <p class="quote">"Doing something I thought I could never do" — that is the best feeling I know.</p>
+    </div>
+      </div>
+</section>
+
+<section id="contact">
+  <div class="wrap about">
+    <div>
+      <h2><span class="u">Contact</span></h2>
+      <p class="sub">Open to work and internships in Cairo — send me the project details and I will reply.</p>
+      <div class="contact-acts">
+        <a class="btn primary" href="mailto:hosamthomas5@gmail.com">Email me</a>
+        <a class="btn" href="contact.html">Contact page</a>
+      </div>
     </div>
     <div class="card findme">
       <h3>Find me here</h3>
@@ -607,5 +744,16 @@ footer .wrap{padding-inline:20px}
   </div>
 </footer>
 
+<script>
+(function(){
+  var r=document.querySelector('.skills-rail');
+  if(!r) return;
+  if(!('IntersectionObserver' in window)){r.classList.add('in');return;}
+  var io=new IntersectionObserver(function(es){
+    for(var i=0;i<es.length;i++){if(es[i].isIntersecting){r.classList.add('in');io.disconnect();break;}}
+  },{threshold:.1});
+  io.observe(r);
+})();
+</script>
 </body>
 </html>
