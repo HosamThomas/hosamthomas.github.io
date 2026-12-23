@@ -325,18 +325,3 @@ svg.choc{animation:chocWob 3.2s ease-in-out infinite}
 @media (max-width:520px){#fab .fab-btn span{display:none}#fab .fab-btn{padding:8px 11px}#fab{bottom:68px}}
 @media (prefers-reduced-motion:reduce){#fab .fab-panel{animation:none}}
 .no-motion #fab .fab-panel{animation:none}
-
-/* روابط سريعة في الشريط العلوي */
-#quicknav{display:flex;align-items:center;gap:8px;margin-inline-end:auto;min-width:0;max-width:min(620px,68vw);overflow-x:auto;scrollbar-width:none;padding:2px}
-#quicknav::-webkit-scrollbar{display:none}
-#quicknav a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:700;line-height:1.4;padding:6px 13px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:var(--radius) 4px var(--radius) 4px;transition:transform .15s,border-color .15s}
-#quicknav a:hover{transform:translateY(-2px);border-color:var(--accent)}
-#quicknav a#pf-link{margin-inline-end:0;background:var(--accent);border-color:var(--accent);color:#fff}
-@media (max-width:640px){
-  .top{flex-wrap:wrap;row-gap:8px}
-  #quicknav{order:3;flex:1 0 100%;max-width:none;justify-content:flex-start;gap:6px;overflow:visible}
-  #quicknav a{font-size:12px;padding:5px 10px}
-  #menu-btn{margin-inline-start:auto}
-  body:not(.contact-page){padding-top:50px}
-}
-}
