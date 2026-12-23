@@ -87,7 +87,7 @@ a{color:var(--accent)}
 /* ترحيب */
 .t-welcome{min-height:100vh;display:grid;align-items:center;padding-top:90px}
 .t-welcome .welcome-grid{width:100%}
-.w-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;opacity:0;transform:translateY(8px);pointer-events:none;transition:.4s}
+.w-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .3s,transform .3s}
 .w-actions.on{opacity:1;transform:none;pointer-events:auto}
 .preview-mode .w-actions{opacity:1;transform:none;pointer-events:auto}
 
