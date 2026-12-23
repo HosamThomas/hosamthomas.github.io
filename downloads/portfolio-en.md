@@ -32,10 +32,10 @@ The channel holds 29 videos, plus short content on TikTok and Instagram.
 
 ## Skills
 
-- Presenting and writing: On-camera presenting, Script writing, Arabic copywriting, Prompt writing
-- Shooting: Camera and phone shooting, Lighting, Framing
-- Editing and sound: Video editing, Pacing, Audio cleanup
-- Graphics: Print design, Social design, Portrait retouch
+- Content and video: Video shooting, Lighting, Framing and composition, Video editing, Audio processing, On-camera presenting, UGC and product-ad content
+- Soft skills: Communication, Listening, Persuasion, Time management, Problem solving, Working under pressure, Fast learning
+- Writing: Script writing, Arabic copywriting, Prompt writing
+- Design: Graphic design, Social media design, Portrait retouching (Photoshop)
 
 Programs and tools: Photoshop · Illustrator · Premiere · CapCut · ChatGPT · Gemini · Flow · Claude
 
