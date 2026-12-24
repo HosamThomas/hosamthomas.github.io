@@ -105,6 +105,20 @@ h2 .u::after{content:'';position:absolute;inset-inline:-4px;bottom:2px;height:9p
 .vid .txt h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 6px;line-height:1.5;color:var(--ink)}
 .vid .txt p{margin:0;font-size:14px;color:var(--ink2)}
 .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--purple);background:rgba(91,42,134,.09);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.reel{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--card);border:1.5px solid var(--line);
+  border-radius:16px;box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s,border-color .18s,box-shadow .18s}
+.reel:hover{transform:translateY(-3px);border-color:var(--purple);box-shadow:0 14px 30px rgba(36,26,46,.14)}
+.reel .rth{position:relative;aspect-ratio:9/16;overflow:hidden;background:#1b1424}
+.reel .rth img{width:100%;height:100%;object-fit:cover}
+.reel .play{position:absolute;inset:0;display:grid;place-items:center}
+.reel .play i{width:46px;height:46px;border-radius:50%;background:rgba(251,245,230,.94);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.reel .play i::before{content:'';display:block;width:0;height:0;border-inline-start:14px solid var(--purple);border-block:9px solid transparent;margin-inline-start:3px}
+.reel .rtxt{padding:12px 13px 14px;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
+.reel .rtxt .tag{margin:0;font-size:11.5px}
+.reel .rgo{font-size:12.5px;font-weight:700;color:var(--gold)}
+@media(max-width:860px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}}
+.channel p a{color:var(--purple);font-weight:700;text-decoration:none;border-bottom:1.5px solid rgba(91,42,134,.35)}
 
 .channel{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:20px;
   background:rgba(91,42,134,.06);border:1.5px dashed rgba(91,42,134,.3);border-radius:14px;padding:16px 20px}
@@ -452,6 +466,35 @@ footer .wrap{padding-inline:20px}
     <div class="channel">
       <p>القناة فيها <b>٢٩ فيديو</b>، وفيه محتوى قصير على تيك توك وإنستجرام.</p>
       <a class="btn" href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">القناة كلها</a>
+    </div>
+  </div>
+</section>
+
+<section id="reels">
+  <div class="wrap">
+    <h2><span class="u">ريلز</span></h2>
+    <p class="sub">آخر ٤ ريلز على إنستجرام — تقديم ومحتوى.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/hosamthomas/reel/DWEgabzDBXb/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-1.webp" width="480" height="852" alt="ريل 1 على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/hosamthomas/reel/DWB5iDPDNDN/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-2.webp" width="480" height="852" alt="ريل 2 على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/hosamthomas/reel/DV-z5wHOkT_/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-3.webp" width="480" height="852" alt="ريل 3 على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/hosamthomas/reel/DV5qcTHsOAv/" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/reel-4.webp" width="480" height="852" alt="ريل 4 على إنستجرام" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">ريل · إنستجرام</span><span class="rgo">شوفه على إنستجرام</span></div>
+      </a>
+    </div>
+    <div class="channel">
+      <p>فيه ريلز أكتر على <b>إنستجرام</b> — <span dir="ltr">@hosamthomas</span></p>
+      <a class="btn" href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener">إنستجرام</a>
     </div>
   </div>
 </section>
