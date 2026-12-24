@@ -236,10 +236,13 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
 .skhead{display:flex;align-items:baseline;gap:10px;margin:0}
 .sknum{flex:0 0 auto;font-family:var(--f-head);font-weight:900;font-size:13px;letter-spacing:.1em;color:var(--gold)}
 .skcard h3{font-family:var(--f-head);font-weight:900;font-size:20px;line-height:1.45;color:var(--purple);margin:0}
-.skdesc{margin:0;font-size:14.5px;line-height:1.75;color:var(--ink2)}
+.sksrc{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
+.sksrc b{display:inline-block;font-family:var(--f-head);font-weight:900;font-size:11.5px;color:var(--purple);
+  background:rgba(91,42,134,.1);border-radius:6px;padding:2px 9px;margin-inline-end:7px;vertical-align:1px}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
 .chips li{font-size:15px;font-weight:700;color:var(--ink);background:rgba(91,42,134,.08);border:1.5px solid rgba(91,42,134,.2);
   border-radius:999px;padding:8px 15px;line-height:1.25}
+.sknames{direction:ltr;text-align:right;margin:8px 0 0;font-size:12.5px;line-height:1.8;color:var(--ink2)}
 .skcard.soft{background:#f7f0fc;border-color:rgba(91,42,134,.34);box-shadow:0 6px 0 rgba(91,42,134,.1)}
 .skcard.soft .chips li{background:#fff;border-color:rgba(91,42,134,.24)}
 .skcard.tools{grid-column:1 / -1}
@@ -250,6 +253,8 @@ footer a{font-weight:700;text-decoration:none;color:var(--purple)}
   .skcard{padding:18px 18px 20px}
   .skcard h3{font-size:18px}
   .chips li{font-size:14px;padding:7px 13px}
+  .sksrc{font-size:13.5px;line-height:1.8}
+  .sknames{font-size:12px}
 }
 
 
@@ -459,7 +464,8 @@ footer .wrap{padding-inline:20px}
 
       <article class="skcard">
         <div class="skhead"><span class="sknum">٠١</span><h3>محتوى وفيديو</h3></div>
-        <p class="skdesc">من الفكرة والسكريبت، للكاميرا والإضاءة، للفيديو النهائي.</p>
+        <p class="sksrc"><b>المصدر</b>شهادات صناعة المحتوى والريلز، و٦ سنين تصوير، و٢٩ فيديو على القناة.</p>
+        <p class="sknames">The Art Of Content Creation (Eman Sobhy) · Reels From Scratch To Screen (Malak Hatem) · Low Budget Content Creation (Abdelrahman Magdy)</p>
         <ul class="chips">
           <li>تصوير فيديو</li>
           <li>إضاءة</li>
@@ -473,7 +479,7 @@ footer .wrap{padding-inline:20px}
 
       <article class="skcard soft">
         <div class="skhead"><span class="sknum">٠٢</span><h3>مهارات شخصية (سوفت سكيلز)</h3></div>
-        <p class="skdesc">اتعلمتها من شغل مباشر مع الناس في كافيتريا وسوبر ماركت، ومن شغل في ورش ومصانع، وبتدرب عليها كل يوم.</p>
+        <p class="sksrc"><b>المصدر</b>برنامج McKinsey.org Forward: حل المشكلات، التواصل المؤثر، العقلية المرنة، وأساسيات الأدوات الرقمية + تدريب يومي.</p>
         <ul class="chips">
           <li>التواصل</li>
           <li>الاستماع</li>
@@ -487,7 +493,8 @@ footer .wrap{padding-inline:20px}
 
       <article class="skcard">
         <div class="skhead"><span class="sknum">٠٣</span><h3>كتابة</h3></div>
-        <p class="skdesc">سكريبت وكلام عربي بيوصل من غير لف.</p>
+        <p class="sksrc"><b>المصدر</b>أساسيات الكتابة ١ و٢ و٣، والسكريبت، والكوميدي، وأسرار المحتوى، وكتابة ٢٩ فيديو للقناة.</p>
+        <p class="sknames">Writing Fundamentals 1/2/3 (Rehab Hany) · The Origins Of Scriptwriting (Nourhan Ezz) · Comedy Writing (Mahmoud El Far) · Content Secrets (Yehia Kariem)</p>
         <ul class="chips">
           <li>كتابة سكريبت</li>
           <li>كتابة عربي</li>
@@ -497,7 +504,7 @@ footer .wrap{padding-inline:20px}
 
       <article class="skcard">
         <div class="skhead"><span class="sknum">٠٤</span><h3>تصميم</h3></div>
-        <p class="skdesc">جرافيك للسوشيال ميديا، وريتوش بورتريه.</p>
+        <p class="sksrc"><b>المصدر</b>شغل جرافيك في مطبعة (مواد مطبوعة وسوشيال ميديا) + ريتوش بورتريه في Photoshop.</p>
         <ul class="chips">
           <li>جرافيك ديزاين</li>
           <li>تصميم سوشيال ميديا</li>
@@ -507,7 +514,7 @@ footer .wrap{padding-inline:20px}
 
       <article class="skcard tools">
         <div class="skhead"><span class="sknum">٠٥</span><h3>برامج وأدوات</h3></div>
-        <p class="skdesc">البرامج اللي بشتغل بيها كل يوم.</p>
+        <p class="sksrc"><b>المصدر</b>الأدوات اللي بشتغل بيها كل يوم في شغل حقيقي.</p>
         <ul class="chips">
           <li>Photoshop</li>
           <li>Illustrator</li>
