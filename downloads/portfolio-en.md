@@ -30,9 +30,11 @@ I like to understand a thing before I do it, try it myself and then try it again
 
 The channel holds 29 videos, plus short content on TikTok and Instagram.
 
+- Reels: the last four reels on Instagram — instagram.com/hosamthomas
+
 ## Skills
 
-- Content and video: Video shooting, Lighting, Framing and composition, Video editing, Audio processing, On-camera presenting, UGC and product-ad content — source: The Art Of Content Creation (Eman Sobhy), Reels From Scratch To Screen (Malak Hatem), Low Budget Content Creation (Abdelrahman Magdy) + six years behind a camera + 29 videos on the channel
+- Content and video: Video shooting, Lighting, Framing and composition, Video editing, Reels and Shorts, Audio processing, On-camera presenting, UGC and product-ad content — source: The Art Of Content Creation (Eman Sobhy), Reels From Scratch To Screen (Malak Hatem), Low Budget Content Creation (Abdelrahman Magdy) + six years behind a camera + 29 videos on the channel
 - Soft skills: Communication, Listening, Persuasion, Time management, Problem solving, Working under pressure, Fast learning — source: the McKinsey.org Forward program (problem solving, communicating with impact, an adaptable mindset, the basics of digital tools) + daily practice
 - Writing: Script writing, Arabic copywriting, Prompt writing — source: Writing Fundamentals 1, 2 and 3 (Rehab Hany), The Origins Of Scriptwriting (Nourhan Ezz), Comedy Writing (Mahmoud El Far), Content Secrets (Yehia Kariem) + 29 scripts written for the channel
 - Design: Graphic design, Social media design, Portrait retouching (Photoshop) — source: graphic design in a print shop + portrait retouching in Photoshop
