@@ -105,6 +105,15 @@ h2 .u::after{content:'';position:absolute;inset-inline:-4px;bottom:2px;height:9p
 .vid .txt h3{font-family:var(--f-head);font-weight:700;font-size:17px;margin:0 0 6px;line-height:1.5;color:var(--ink)}
 .vid .txt p{margin:0;font-size:14px;color:var(--ink2)}
 .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--purple);background:rgba(91,42,134,.09);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+/* أول ٣ كروت: شورتات رأسية بالمشكلة / اللي عملته / النتيجة */
+.works.feat{grid-template-columns:repeat(3,1fr);margin-bottom:6px}
+.works.feat .vid .th{aspect-ratio:9/16}
+.works.feat .vid .txt h3{font-size:16px;margin-bottom:10px}
+.vid .txt p.row{margin:0 0 8px;font-size:13.5px;line-height:1.65}
+.vid .txt p.row:last-child{margin-bottom:0}
+.vid .txt p.row b{display:block;font-size:11.5px;font-weight:700;color:var(--gold);letter-spacing:.04em}
+@media(max-width:860px){.works.feat{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.works.feat{grid-template-columns:1fr}}
 .reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .reel{display:flex;flex-direction:column;overflow:hidden;text-decoration:none;background:var(--card);border:1.5px solid var(--line);
   border-radius:16px;box-shadow:0 8px 22px rgba(36,26,46,.08);transition:transform .18s,border-color .18s,box-shadow .18s}
@@ -440,6 +449,38 @@ footer .wrap{padding-inline:20px}
   <div class="wrap">
     <h2><span class="u">شغل منشور</span></h2>
     <p class="sub">فيديوهات على قناتي في يوتيوب — قدّمتها بنفسي، من الفكرة للتقديم.</p>
+
+    <div class="works feat">
+
+      <a class="vid" href="https://www.youtube.com/shorts/ZSqXvZ4PFEY" target="_blank" rel="noopener">
+        <div class="th"><img src="https://i.ytimg.com/vi/ZSqXvZ4PFEY/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZSqXvZ4PFEY/maxresdefault.jpg'"><div class="play"><i></i></div></div>
+        <div class="txt"><span class="tag">شورت · يوتيوب · ٩ ثواني</span><h3>«بكرة»</h3>
+          <p class="row"><b>المشكلة</b>كلنا بنأجّل بكلمة «بكرة»، والكلمة بقت نكتة بنقولها وبنمشي.</p>
+          <p class="row"><b>اللي عملته</b>كتبت «بكرة» على ورقة بإيدي، وقطعت على كلوز-أب للفم وهو بيقولها. فكرة واحدة، من غير أي كلام زيادة.</p>
+          <p class="row"><b>النتيجة</b>أعلى فيديو على القناة: ٢٠٠٠ مشاهدة، وأقصر فيديو فيها.</p>
+        </div>
+      </a>
+
+      <a class="vid" href="https://www.youtube.com/shorts/9l9I7woAS8k" target="_blank" rel="noopener">
+        <div class="th"><img src="https://i.ytimg.com/vi/9l9I7woAS8k/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/9l9I7woAS8k/maxresdefault.jpg'"><div class="play"><i></i></div></div>
+        <div class="txt"><span class="tag">شورت · يوتيوب · ٣١ ثانية</span><h3>«مش كل رقم كبير»</h3>
+          <p class="row"><b>المشكلة</b>الأرقام الكبيرة بتوقّف الناس قبل ما يبدأوا، مش بتشجعهم.</p>
+          <p class="row"><b>اللي عملته</b>فتحت بعدّاد أرقام بيجري وشارت نازل، وبعدها قطعت ليّ وأنا بشرح الفكرة في نص دقيقة.</p>
+          <p class="row"><b>النتيجة</b>١٢٠٠ مشاهدة، وتالت أعلى فيديو على القناة.</p>
+        </div>
+      </a>
+
+      <a class="vid" href="https://www.youtube.com/shorts/O8wOYpXDrbU" target="_blank" rel="noopener">
+        <div class="th"><img src="https://i.ytimg.com/vi/O8wOYpXDrbU/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/O8wOYpXDrbU/maxresdefault.jpg'"><div class="play"><i></i></div></div>
+        <div class="txt"><span class="tag">شورت · يوتيوب · ٢١ ثانية</span><h3>«تفتكر إيه أكبر كذبة عايشينها؟»</h3>
+          <p class="row"><b>المشكلة</b>بنقول لأنفسنا كلام مش صحيح، ومحدش بيوقف يسأل نفسه ليه.</p>
+          <p class="row"><b>اللي عملته</b>سؤال في أول ثانية، كلوز-أب وعين في الكاميرا، وكابشن كبير واضح طول الفيديو.</p>
+          <p class="row"><b>النتيجة</b>١١٠٠ مشاهدة في ٢١ ثانية، بفيديو كله وش في الكاميرا.</p>
+        </div>
+      </a>
+    </div>
+
+    <hr class="rule" style="margin:14px 0 24px">
     <div class="works">
 
       <a class="vid" href="https://www.youtube.com/watch?v=xFvGag353wQ" target="_blank" rel="noopener">
