@@ -353,6 +353,10 @@ footer .wrap{padding-inline:20px}
 .vid.playing .th .play{display:none}
 .rcap{font-size:12.5px;color:var(--ink2);line-height:1.55}
 
+#projects .does{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){#projects .does{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){#projects .does{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -476,6 +480,32 @@ footer .wrap{padding-inline:20px}
     <div class="channel">
       <p>The channel has <b>29 videos</b>, plus short content on TikTok and Instagram.</p>
       <a class="btn" href="https://www.youtube.com/@HosamThomas" target="_blank" rel="noopener">The whole channel</a>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2><span class="u">Projects I built</span></h2>
+    <p class="sub">Things I built with AI tools — I set the brief, the rules and the decisions; the build happened with me, step by step.</p>
+    <div class="does">
+      <div class="c"><div class="n">01</div><h3>Laqta — a content-creation school</h3>
+        <p><b>Problem</b> Everything out there teaches theory. Nothing walks you from your first video to actually working.</p>
+        <p><b>What I did</b> I wrote the curriculum myself — the order, and every lesson with its exercise, quiz and a gate that only opens when the work is done — then built the platform with AI tools until it ran.</p>
+        <p><b>Result</b> 102 lessons across 7 levels, 91 explainer videos, 102 exercises and 26 exams. Tested end to end.</p>
+        <p><a href="https://lqta-academy.surge.sh" target="_blank" rel="noopener">lqta-academy.surge.sh</a></p>
+      </div>
+      <div class="c"><div class="n">02</div><h3>A Chrome extension that analyses video</h3>
+        <p><b>Problem</b> Understanding why a video worked means watching it and taking notes by hand — and an hour later you have forgotten the first three seconds, which is what decided it.</p>
+        <p><b>What I did</b> I specified an extension that analyses the full video, not frames, and returns a report: the idea, the hook, the structure, and what is missing. A second extension dubs YouTube videos into Egyptian Arabic.</p>
+        <p><b>Result</b> Two working Chrome extensions, both running on a free API key — no server, no subscription.</p>
+      </div>
+      <div class="c"><div class="n">03</div><h3>Egypt trends site</h3>
+        <p><b>Problem</b> Egyptian trends are scattered across four platforms, and most “trend” roundups are foreign or stale.</p>
+        <p><b>What I did</b> I built a site that pulls Egypt’s trends from TikTok, Google, X and Facebook, and refreshes itself every morning.</p>
+        <p><b>Result</b> Updates daily on its own — 110 trends in a single run.</p>
+        <p><a href="https://trends-eg-vpm655.surge.sh" target="_blank" rel="noopener">trends-eg-vpm655.surge.sh</a></p>
+      </div>
     </div>
   </div>
 </section>
