@@ -345,6 +345,14 @@ footer .wrap{padding-inline:20px}
   .top nav.sitebar a:not([aria-current]):not(.ghost){display:none}
 }
 
+
+/* ==== in-page player + tiktok samples ==== */
+.vid .th{cursor:pointer}
+.vid .th iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid .yt{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--purple);text-decoration:underline;text-underline-offset:3px}
+.vid.playing .th .play{display:none}
+.rcap{font-size:12.5px;color:var(--ink2);line-height:1.55}
+
 </style>
 </head>
 <body>
@@ -441,25 +449,25 @@ footer .wrap{padding-inline:20px}
     <p class="sub">Videos on my YouTube channel — I presented them myself, from idea to camera.</p>
     <div class="works">
 
-      <a class="vid" href="https://www.youtube.com/watch?v=xFvGag353wQ" target="_blank" rel="noopener">
+      <div class="vid" data-yt="xFvGag353wQ">
         <div class="th"><img src="https://i.ytimg.com/vi/xFvGag353wQ/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xFvGag353wQ/mqdefault.jpg'"><div class="play"><i></i></div></div>
         <div class="txt"><span class="tag">Video · YouTube</span><h3><span lang="ar" dir="rtl">ليه ناس كتير بتفشل بسبب محتوى تطوير الذات؟</span></h3><p>Presented · idea and script</p></div>
-      </a>
+      <a class="yt" href="https://www.youtube.com/watch?v=xFvGag353wQ" target="_blank" rel="noopener">Watch on YouTube</a></div>
 
-      <a class="vid" href="https://www.youtube.com/watch?v=LyVyBfw81q8" target="_blank" rel="noopener">
+      <div class="vid" data-yt="LyVyBfw81q8">
         <div class="th"><img src="https://i.ytimg.com/vi/LyVyBfw81q8/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/LyVyBfw81q8/mqdefault.jpg'"><div class="play"><i></i></div></div>
         <div class="txt"><span class="tag">Video · YouTube</span><h3><span lang="ar" dir="rtl">إيه اللي اتغير فينا؟ وليه بقينا تايهين كده؟</span></h3><p>Presented · idea and script</p></div>
-      </a>
+      <a class="yt" href="https://www.youtube.com/watch?v=LyVyBfw81q8" target="_blank" rel="noopener">Watch on YouTube</a></div>
 
-      <a class="vid" href="https://www.youtube.com/watch?v=BchFfcOesgE" target="_blank" rel="noopener">
+      <div class="vid" data-yt="BchFfcOesgE">
         <div class="th"><img src="https://i.ytimg.com/vi/BchFfcOesgE/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/BchFfcOesgE/mqdefault.jpg'"><div class="play"><i></i></div></div>
         <div class="txt"><span class="tag">Video · YouTube</span><h3><span lang="ar" dir="rtl">الفشل مش عيب… العيب إنك ما تفشلش</span></h3><p>Presented · idea and script</p></div>
-      </a>
+      <a class="yt" href="https://www.youtube.com/watch?v=BchFfcOesgE" target="_blank" rel="noopener">Watch on YouTube</a></div>
 
-      <a class="vid" href="https://www.youtube.com/watch?v=R79vSrpFTfU" target="_blank" rel="noopener">
+      <div class="vid" data-yt="R79vSrpFTfU">
         <div class="th"><img src="https://i.ytimg.com/vi/R79vSrpFTfU/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/R79vSrpFTfU/mqdefault.jpg'"><div class="play"><i></i></div></div>
         <div class="txt"><span class="tag">Video · YouTube</span><h3><span lang="ar" dir="rtl">متضيعش رمضان زي كل سنة… شوف الفيديو ده</span></h3><p>Presented · idea and script</p></div>
-      </a>
+      <a class="yt" href="https://www.youtube.com/watch?v=R79vSrpFTfU" target="_blank" rel="noopener">Watch on YouTube</a></div>
 
     </div>
 
@@ -495,6 +503,35 @@ footer .wrap{padding-inline:20px}
     <div class="channel">
       <p>More reels on <b>Instagram</b> — <span dir="ltr">@hosamthomas</span></p>
       <a class="btn" href="https://www.instagram.com/hosamthomas" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section id="tiktok">
+  <div class="wrap">
+    <h2><span class="u">TikTok</span></h2>
+    <p class="sub">Short-form on TikTok — same approach: face to camera, one idea, fast pace.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.tiktok.com/@hossam_thomas/video/7618483257453088017" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/tt-1.webp" width="480" height="852" alt="TikTok video — What's the biggest lie we live?" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Video · TikTok</span><span class="rcap">What's the biggest lie we live?</span><span class="rgo">Watch it on TikTok</span></div>
+      </a>
+      <a class="reel" href="https://www.tiktok.com/@hossam_thomas/video/7618475188006538497" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/tt-2.webp" width="480" height="852" alt="TikTok video — You know when you get really excited?" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Video · TikTok</span><span class="rcap">You know when you get really excited?</span><span class="rgo">Watch it on TikTok</span></div>
+      </a>
+      <a class="reel" href="https://www.tiktok.com/@hossam_thomas/video/7618467145747270928" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/tt-3.webp" width="480" height="852" alt="TikTok video — Feeling like a failure doesn't mean you are one" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Video · TikTok</span><span class="rcap">Feeling like a failure doesn't mean you are one</span><span class="rgo">Watch it on TikTok</span></div>
+      </a>
+      <a class="reel" href="https://www.tiktok.com/@hossam_thomas/video/7618127853992938773" target="_blank" rel="noopener">
+        <div class="rth"><img src="assets/pf/tt-4.webp" width="480" height="852" alt="TikTok video — The biggest thing that eats your whole day" loading="lazy"><div class="play"><i></i></div></div>
+        <div class="rtxt"><span class="tag">Video · TikTok</span><span class="rcap">The biggest thing that eats your whole day</span><span class="rgo">Watch it on TikTok</span></div>
+      </a>
+    </div>
+    <div class="channel">
+      <p><b>10.3K followers</b> and <b>22.7K likes</b> on the account — <span dir="ltr">@hossam_thomas</span></p>
+      <a class="btn" href="https://www.tiktok.com/@hossam_thomas" target="_blank" rel="noopener">TikTok</a>
     </div>
   </div>
 </section>
@@ -711,6 +748,26 @@ footer .wrap{padding-inline:20px}
     <span><a href="contact.html">Contact</a> · <a href="index.html">Site</a></span>
   </div>
 </footer>
+
+
+<script>
+document.querySelectorAll('.vid[data-yt]').forEach(function(card){
+  var th=card.querySelector('.th'); if(!th) return;
+  th.addEventListener('click', function(){
+    if(th.dataset.loaded) return;
+    th.dataset.loaded='1';
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+card.dataset.yt+'?autoplay=1&rel=0&playsinline=1';
+    f.title='YouTube video';
+    f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    f.setAttribute('allowfullscreen','');
+    f.setAttribute('frameborder','0');
+    th.innerHTML='';
+    th.appendChild(f);
+    card.classList.add('playing');
+  });
+});
+</script>
 
 </body>
 </html>
